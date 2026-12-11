@@ -1,599 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
-        window.__firebase_config = firebaseConfig;
-        window.__initial_auth_token = initialAuthToken;
-        window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMTMyMjUwMTQ3ODkyODQ2OTM1MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzBmMGI0MzYyNTk2OTVjYmRfNmRhN2EwNTdfS2FwcmFfU2lsYWlfTW9iaWxlX0FwcC5odG1sLTc1MyJ9LCJleHAiOjE3OTIzODc3MzQsImlhdCI6MTc5MjM4NDEzNCwiYWxnIjoiUlMyNTYifQ.R3Fbky6Cna2mUwu662Nw4UWE9vLOJv7-86kNCUrgdSsjp6jUjd4HuykaGkDmM5Q7rU-pS3ifNsclAyPrwjwhX1q-FrQ7La2uKH1niXHS2mf-S-wFzdKIYkF4gh6OEGTXGIiChKFMqysrquwBl2e1kgvLwpGejTDMp8m1l7eFY7S_agB8mosCI-L9Fa3PsMhZOa1tULDaeVbADaebp4ZoqcMnUo0sOxzrtbulmzEZZS_wJ-amQYJ3t2rP2A_m-q9pAxIibVyaLp7GfDJHESgmvCCUd1iqnJRe17V6t20-DiEetQZ7R1NBGz0swEeUrAxokjsyXBaUFbpDzDemoRYy9w","c_0f0b436259695cbd_6da7a057_Kapra_Silai_Mobile_App.html-753")</script><script data-bard-client-injected="true">
-  document.addEventListener('input', (event) => {
-    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
-      const clonedDoc = document.cloneNode(true);
-      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
-      injectedScripts.forEach(el => el.remove());
-      window.parent.postMessage({
-        type: 'inlineEdit',
-        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
-      }, '*');
-    }
-  });
-</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
-</script><script data-bard-client-injected="true">(function(){'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,c){if(a==Array.prototype||a==Object.prototype)return a;a[b]=c.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var c=a[b];if(c&&c.Math==Math)return c}throw Error("Cannot find global object");}var n=l(this);
-function p(a,b){if(b)a:{var c=n;a=a.split(".");for(var d=0;d<a.length-1;d++){var e=a[d];if(!(e in c))break a;c=c[e]}a=a[a.length-1];d=c[a];b=b(d);b!=d&&b!=null&&h(c,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(d){return a.next(d)}function c(d){return a.throw(d)}return new Promise(function(d,e){function f(g){g.done?d(g.value):Promise.resolve(g.value).then(b,c).then(f,e)}f(a.next())})}function t(a){return r(a())}
-p("Object.values",function(a){return a?a:function(b){var c=[],d;for(d in b)Object.prototype.hasOwnProperty.call(b,d)&&c.push(b[d]);return c}});p("Array.prototype.includes",function(a){return a?a:function(b,c){var d=this;d instanceof String&&(d=String(d));var e=d.length;c=c||0;for(c<0&&(c=Math.max(c+e,0));c<e;c++){var f=d[c];if(f===b||Object.is(f,b))return!0}return!1}});/*
-
- MIT License
-
- Copyright (c) 2017-2023 W.Y.
-
- Permission is hereby granted, free of charge, to any person obtaining a copy
- of this software and associated documentation files (the "Software"), to deal
- in the Software without restriction, including without limitation the rights
- to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- copies of the Software, and to permit persons to whom the Software is
- furnished to do so, subject to the following conditions:
-
- The above copyright notice and this permission notice shall be included in
- all copies or substantial portions of the Software.
-
- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
- SOFTWARE.
-
-*/
-function u(a,b){var c=a.style;b.backgroundColor&&(c.backgroundColor=b.backgroundColor);b.width&&(c.width=`${b.width}px`);b.height&&(c.height=`${b.height}px`);var d=b.style;d!=null&&Object.keys(d).forEach(e=>{c[e]=d[e]})};var v=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let c=0,d=a.length;c<d;c++)b.push(a[c]);return b}let x=null;function y(a={}){return x?x:a.u?x=a.u:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
-function A(a,b={}){var c;if(!(c=b.width)){c=z(a,"border-left-width");var d=z(a,"border-right-width");c=a.clientWidth+c+d}(b=b.height)||(b=z(a,"border-top-width"),d=z(a,"border-bottom-width"),b=a.clientHeight+b+d);return{width:c,height:b}}function B(a){return new Promise((b,c)=>{var d=new Image;d.onload=()=>{d.decode().then(()=>{requestAnimationFrame(()=>b(d))})};d.onerror=c;d.crossOrigin="anonymous";d.decoding="async";d.src=a})}
-function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
-function D(a,b,c){return t(function*(){var d=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");d.setAttribute("width",`${b}`);d.setAttribute("height",`${c}`);d.setAttribute("viewBox",`0 0 ${b} ${c}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");d.appendChild(e);e.appendChild(a);return C(d)})}
-var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(c=>{var d=a.getPropertyValue(c),e=a.getPropertyPriority(c);return`${c}: ${d}${e?" !important":""};`}).join(" ")}
-function G(a,b,c,d){a=window.getComputedStyle(a,c);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;c=`.${f}:${c}`;a.cssText?(d=a.getPropertyValue("content"),d=`${a.cssText} content: '${d.replace(/'|"/g,"")}';`):d=F(a,d);g.call(e,document.createTextNode(`${c}{${d}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,c){return t(function*(){var d=yield fetch(a,b);if(d.status===404)throw Error(`Resource "${d.url}" not found`);var e=yield d.blob();return new Promise((f,g)=>{var k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(c({v:d,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function aa(a,b,c){var d=a.replace(/\?.*/,"");c&&(d=a);/ttf|otf|eot|woff2?/i.test(d)&&(d=d.replace(/.*\//,""));return b?`[${b}]${d}`:d}
-function K(a,b,c){return t(function*(){var d=aa(a,b,c.F);if(J[d]!=null)return J[d];c.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield I(a,c.l,({v:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=c.o||""}return J[d]=e})};const L={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function M(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function ba(a){return t(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function ca(a,b){return t(function*(){if(a.currentSrc){var c=document.createElement("canvas");let d=c.getContext("2d");c.width=a.clientWidth;c.height=a.clientHeight;d==null||d.drawImage(a,0,0,c.width,c.height);c=c.toDataURL();return B(c)}c=a.poster;c=yield K(c,L[M(c).toLowerCase()]||"",b);return B(c)})}
-function da(a,b){return t(function*(){try{let c;if(a==null?0:(c=a.contentDocument)==null?0:c.body)return yield N(a.contentDocument.body,b,!0)}catch(c){}return a.cloneNode(!1)})}function ea(a,b){return t(function*(){return E(a,HTMLCanvasElement)?ba(a):E(a,HTMLVideoElement)?ca(a,b):E(a,HTMLIFrameElement)?da(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
-function fa(a,b,c){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var d=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)d=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))d=w(a.contentDocument.body.childNodes);else{let f;d=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(d.length===0||E(a,HTMLVideoElement))return b;yield d.reduce((e,f)=>e.then(()=>N(f,c)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
-return b})}function ha(a,b,c){var d=b.style;if(d){var e=window.getComputedStyle(a);e.cssText?(d.cssText=e.cssText,d.transformOrigin=e.transformOrigin):y(c).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);d.setProperty(f,g,e.getPropertyPriority(f))})}}
-function ia(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(c=>a.value===c.getAttribute("value")))&&b.setAttribute("selected","")}
-function ja(a,b){return t(function*(){var c=a.querySelectorAll?a.querySelectorAll("use"):[];if(c.length===0)return a;var d={};for(var e=0;e<c.length;e++){var f=c[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||d[f]||(d[f]=yield N(g,b,!0))}}c=Object.values(d);if(c.length){d=document.createElementNS("http://www.w3.org/1999/xhtml","svg");d.setAttribute("xmlns","http://www.w3.org/1999/xhtml");d.style.position="absolute";d.style.width="0";d.style.height="0";
-d.style.overflow="hidden";d.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");d.appendChild(e);for(f=0;f<c.length;f++)e.appendChild(c[f]);a.appendChild(d)}return a})}
-function N(a,b,c){return t(function*(){return c||!b.filter||b.filter(a)?Promise.resolve(a).then(d=>ea(d,b)).then(d=>fa(a,d,b)).then(d=>{E(d,Element)&&(ha(a,d,b),G(a,d,":before",b),G(a,d,":after",b),E(a,HTMLTextAreaElement)&&(d.textContent=a.value),E(a,HTMLInputElement)&&d.setAttribute("value",a.value),ia(a,d));return d}).then(d=>ja(d,b)):null})};const O=/url\((['"]?)([^'"]+?)\1\)/g,ka=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,la=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ma(a){var b=[];a.replace(O,(c,d,e)=>{b.push(e);return c});return b.filter(c=>!H(c))}
-function na(a,b,c,d){return t(function*(){try{let e=c?(new URL(b,c||void 0)).toString():b,f;f=yield K(e,L[M(b).toLowerCase()]||"",d);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function oa(a,{K:b}){return b?a.replace(la,c=>{for(;;){let [d,,e]=ka.exec(c)||[];if(!e)return"";if(e===b)return`src: ${d};`}}):a}
-function P(a,b,c){return t(function*(){if(a.search(O)===-1)return a;var d=oa(a,c);return ma(d).reduce((e,f)=>e.then(g=>na(g,f,b,c)),Promise.resolve(d))})};function Q(a,b,c){return t(function*(){var d,e=(d=b.style)==null?void 0:d.getPropertyValue(a);return e?(d=yield P(e,null,c),b.style.setProperty(a,d,b.style.getPropertyPriority(a)),!0):!1})}function pa(a,b){return t(function*(){(yield Q("background",a,b))||(yield Q("background-image",a,b));(yield Q("mask",a,b))||(yield Q("-webkit-mask",a,b))||(yield Q("mask-image",a,b))||(yield Q("-webkit-mask-image",a,b))})}
-function qa(a,b){return t(function*(){var c=E(a,HTMLImageElement);if(c&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var d=c?a.src:a.href.baseVal,e=yield K(d,L[M(d).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...k)=>{try{f(b.h(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");c?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
-function ra(a,b){return t(function*(){var c=w(a.childNodes).map(d=>R(d,b));yield Promise.all(c).then(()=>a)})}function R(a,b){return t(function*(){E(a,Element)&&(yield pa(a,b),yield qa(a,b),yield ra(a,b))})};const S={};function T(a){return t(function*(){var b=S[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return S[a]=b})}function U(a,b){return t(function*(){var c=a.cssText,d=/url\(["']?([^"')]+)["']?\)/g,e=(c.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){var g=f.replace(d,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.l,({result:k})=>{c=c.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>c)})}
-function V(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var c=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var d=c.exec(a);if(d===null)break;b.push(d[0])}a=a.replace(c,"");c=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(d=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=c.exec(a);if(e===null)if(e=d.exec(a),e===null)break;else c.lastIndex=d.lastIndex;else d.lastIndex=
-c.lastIndex;b.push(e[0])}return b}
-function sa(a,b){return t(function*(){var c=[],d=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=T(f.href).then(m=>U(m,b)).then(m=>V(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Fa){}})).catch(()=>{});d.push(f)}})}catch(f){let g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&d.push(T(e.href).then(k=>U(k,b)).then(k=>V(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
-{}))}});return Promise.all(d).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{c.push(f)})}catch(f){}});return c})})}function ta(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(O)!==-1)}function ua(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var c=w(a.ownerDocument.styleSheets);c=yield sa(c,b);return ta(c)})}
-function va(a){function b(d){(d.style.fontFamily||getComputedStyle(d).fontFamily).split(",").forEach(e=>{c.add(e.trim().replace(/["']/g,""))});Array.from(d.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var c=new Set;b(a);return c}function wa(a,b){return t(function*(){var c=yield ua(a,b),d=va(a);return(yield Promise.all(c.filter(e=>d.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>P(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
-function xa(a,b){return t(function*(){var c=b.m!=null?b.m:b.A?null:yield wa(a,b);if(c){let d=document.createElement("style");d.appendChild(document.createTextNode(c));a.firstChild?a.insertBefore(d,a.firstChild):a.appendChild(d)}})};function ya(a,b={}){return t(function*(){var {width:c,height:d}=A(a,b),e=yield N(a,b,!0);yield xa(e,b);yield R(e,b);u(e,b);return yield D(e,c,d)})}
-function za(a,b={}){return t(function*(){var {width:c,height:d}=A(a,b),e=yield ya(a,b);e=yield B(e);var f=document.createElement("canvas"),g=f.getContext("2d"),k=b.I||window.devicePixelRatio||1,m=b.j||c,q=b.i||d;f.width=m*k;f.height=q*k;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
-f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Aa(a,b={}){return t(function*(){return(yield za(a,b)).toDataURL()})};const Ba=["gemini.google.com","corp.google.com","proxy.googlers.com"];function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var c=document.createElement("canvas");c.width=a;c.height=b;return c.toDataURL("image/png")}const Y=X(1,1);
-function Z(a){return t(function*(){try{return yield Aa(a,{j:a.offsetWidth,i:a.offsetHeight,A:!0,filter:b=>{if(b.tagName==="IMG"){let c=b.getAttribute("src");if(!c||c.trim()===""||b.style.display==="none")return!1}return!0},o:Y,h:()=>Y})}catch(b){return X(a.offsetWidth,a.offsetHeight)}})}
-function Ca(){return t(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,c=document.body.cloneNode(!0);c.querySelectorAll('[class*="animate"]').forEach(d=>{d.classList.remove(...Array.from(d.classList).filter(e=>e.startsWith("animate")))});c.style.width=`${a}px`;c.style.height=`${b}px`;return c})}
-function Da(a){return t(function*(){var b=document.body;if(W()){var c=yield Ca();b=c;document.body.appendChild(c)}c=yield Z(b);W()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:c,topOffset:document.documentElement.scrollTop},a.origin)})}function Ea(a){return t(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
-window.addEventListener("message",a=>t(function*(){if(Ba.some(c=>a.origin.includes(c))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Da(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ea(a)))}}));
-})();</script><script data-bard-client-injected="true">(function() {
-  // Ensure this script is executed only once
-  if (window.firebaseAuthBridgeScriptLoaded) {
-    return;
-  }
-  window.firebaseAuthBridgeScriptLoaded = true;
-
-  let nextTokenPromiseId = 0;
-
-  // Stores { resolve, reject } for ongoing token requests
-  const pendingTokenPromises = {};
-
-  // Listen for messages from the Host Application
-  window.addEventListener('message', function(event) {
-
-    const messageData = event.data;
-
-  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
-      const { success, token, error, promiseId } = messageData ?? {};
-      if (pendingTokenPromises[promiseId]) {
-        if (success) {
-          pendingTokenPromises[promiseId].resolve(token);
-        } else {
-          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
-        }
-        delete pendingTokenPromises[promiseId];
-      }
-    }
-  });
-
-  // Expose a function for the Generated App to request a new Firebase token
-  window.requestNewFirebaseToken = function() {
-    const currentPromiseId = nextTokenPromiseId++;
-    const promise = new Promise((resolve, reject) => {
-      pendingTokenPromises[currentPromiseId] = { resolve, reject };
-    });
-    if (window.parent && window.parent !== window) {
-      window.parent.postMessage({
-        type: 'REQUEST_NEW_FIREBASE_TOKEN',
-        promiseId: currentPromiseId
-      }, '*');
-    } else {
-      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
-      delete pendingTokenPromises[currentPromiseId];
-    }
-    return promise;
-  };
-})();</script><script data-bard-client-injected="true">
-let realOriginalGetUserMedia = null;
-if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
-  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
-}
-
-(function() {
-  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
-    try {
-      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
-        get: function() {
-          return undefined; // Or throw an error
-        },
-        configurable: false
-      });
-    } catch (error) {
-      console.error("Error defining prototype getter:", error);
-    }
-  }
-})();
-
-(function() {
-  const pendingMediaResolvers = {};
-  let nextMediaPromiseId = 0;
-
-  function requestMediaPermissions(constraints) {
-    const mediaPromiseId = nextMediaPromiseId++;
-    const promise = new Promise((resolve, reject) => {
-      pendingMediaResolvers[mediaPromiseId] = (granted) => {
-        delete pendingMediaResolvers[mediaPromiseId];
-        resolve(granted);
-      };
-    });
-
-    window.parent.postMessage({
-      type: 'requestMediaPermission',
-      constraints: constraints,
-      promiseId: mediaPromiseId,
-    }, '*');
-
-    return promise;
-  }
-
-  let originalGetUserMedia = realOriginalGetUserMedia;
-
-  function interceptGetUserMedia() {
-    if (navigator.mediaDevices) {
-      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
-        value: function(constraints) {
-          return requestMediaPermissions(constraints).then((granted) => {
-            if (granted) {
-              if (originalGetUserMedia) {
-                return originalGetUserMedia(constraints);
-              } else {
-                throw new Error("Original getUserMedia not available.");
-              }
-            } else {
-              throw new DOMException('Permission denied', 'NotAllowedError');
-            }
-          });
-        },
-        writable: false,
-        configurable: false
-      });
-    }
-  }
-
-  interceptGetUserMedia();
-
-  const observer = new MutationObserver(function(mutationsList, observer) {
-    for (const mutation of mutationsList) {
-      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
-        interceptGetUserMedia();
-      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
-        interceptGetUserMedia();
-      } else if (mutation.type === 'childList' && mutation.addedNodes) {
-        mutation.addedNodes.forEach(node => {
-          if (node === navigator.mediaDevices) {
-            interceptGetUserMedia();
-          }
-        });
-      }
-    }
-  });
-
-  function interceptSpeechRecognition() {
-    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
-      return;
-    }
-
-    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-
-    const SpeechRecognitionWrapper = function(...args) {
-      const recognizer = new OriginalSpeechRecognition(...args);
-      const originalStart = recognizer.start.bind(recognizer);
-
-      recognizer.start = function() {
-        requestMediaPermissions({ audio: true }).then(granted => {
-          if (granted) {
-            originalStart();
-          } else {
-            const errorEvent = new SpeechRecognitionErrorEvent('error');
-            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
-            recognizer.dispatchEvent(errorEvent);
-          }
-        });
-      };
-
-      return recognizer;
-    };
-
-    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
-    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
-
-    if (window.SpeechRecognition) {
-      window.SpeechRecognition = SpeechRecognitionWrapper;
-    }
-    if (window.webkitSpeechRecognition) {
-      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
-    }
-  }
-
-  interceptSpeechRecognition();
-
-  window.addEventListener('message', function(event) {
-    if (event.data) {
-      if (event.data.type === 'resolveMediaPermission') {
-        const { promiseId, granted } = event.data;
-        if (pendingMediaResolvers[promiseId]) {
-          pendingMediaResolvers[promiseId](granted);
-        }
-      }
-    }
-  });
-
-})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
-function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
-
- Copyright The Closure Library Authors.
- SPDX-License-Identifier: Apache-2.0
-*/
-function A(b,d){function e(){}e.prototype=d.prototype;b.j=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
-let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
-null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.i="";var l=0,t=null,r=null,q=[],F=new TextEncoder,G=new TextDecoder;
-c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*16|0;return(f===
-"x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;(g=t)==null||g.postMessage(a)}};
-Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
-(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
-url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
-</script><script data-bard-client-injected="true">((function(modelInformation) {
-  const originalFetch = window.fetch;
-  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
-  let googleLlmBaseApiUrls = [
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
-  ];
-  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-    );
-  });
-  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-
-  const pendingFetchResolvers = {};
-  let nextPromiseId = 0;
-
-  function handleStringInput(input, optionsArgument) {
-    const actualUrl = input;
-    const fetchCallArgs = [actualUrl, optionsArgument];
-    const effectiveOptions = optionsArgument || {};
-    const bodyForApiKeyCheck = effectiveOptions.body;
-    const bodyForPostMessage = effectiveOptions.body;
-    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
-  }
-
-  function handleRequestInput(input, optionsArgument) {
-    const actualUrl = input.url;
-    const fetchCallArgs = [input, optionsArgument];
-    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
-    let bodyForApiKeyCheck;
-    let bodyForPostMessage;
-
-    if (optionsArgument) {
-      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
-      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
-      if ('body' in optionsArgument) {
-        bodyForApiKeyCheck = optionsArgument.body;
-        bodyForPostMessage = optionsArgument.body;
-      } else {
-        bodyForApiKeyCheck = undefined;
-        bodyForPostMessage = input.body;
-      }
-    } else {
-      bodyForApiKeyCheck = undefined;
-      bodyForPostMessage = input.body;
-    }
-    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
-  }
-
-  window.fetch = function(input, optionsArgument) {
-    let actualUrl;
-    let fetchCallArgs;
-    let effectiveOptions = {};
-    let bodyForApiKeyCheck;
-    let bodyForPostMessage;
-
-    if (typeof input === 'string') {
-      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
-    } else if (input instanceof Request) {
-      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
-    } else {
-      return originalFetch.apply(window, [input, optionsArgument]);
-    }
-
-    effectiveOptions.method = effectiveOptions.method || 'GET';
-    if (!effectiveOptions.headers) {
-      effectiveOptions.headers = new Headers();
-    }
-
-
-    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
-      let apiKeyIsNull = true;
-
-      const regex = new RegExp("models/([^:]+)");
-      const modelNameMatch = actualUrl.match(regex);
-      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
-
-
-      try {
-        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
-        const apiKeyParam = urlObject.searchParams.get('key');
-        if (apiKeyParam) {
-          apiKeyIsNull = false;
-        }
-      } catch (e) {
-        // Continue checks even if URL parsing fails
-      }
-
-      if (apiKeyIsNull && effectiveOptions.headers) {
-        const h = new Headers(effectiveOptions.headers);
-        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
-        if (apiKeyHeaderValue) {
-          apiKeyIsNull = false;
-          return originalFetch.apply(window, fetchCallArgs);
-        }
-      }
-
-      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
-        try {
-          const bodyData = JSON.parse(bodyForApiKeyCheck);
-          if (bodyData && bodyData.apiKey) {
-            apiKeyIsNull = false;
-            return originalFetch.apply(window, fetchCallArgs);
-          }
-        } catch (e) {
-          // Ignore JSON parsing errors
-        }
-      }
-
-      if(apiKeyIsNull) {
-        const promiseId = nextPromiseId++;
-        const promise = new Promise((resolve) => {
-          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
-            delete pendingFetchResolvers[promiseId];
-            resolve(resolvedResponse);
-          };
-        });
-
-        let serializedBodyForPostMessage;
-        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
-            serializedBodyForPostMessage = bodyForPostMessage;
-        } else if (bodyForPostMessage instanceof ReadableStream) {
-            serializedBodyForPostMessage = null;
-        } else {
-            try {
-                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
-            } catch (e) {
-                serializedBodyForPostMessage = null;
-            }
-        }
-
-        const messageOptions = {
-            method: effectiveOptions.method,
-            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
-            body: serializedBodyForPostMessage
-        };
-
-        window.parent.postMessage({
-          type: 'requestFetch',
-          url: actualUrl,
-          modelName: modelName,
-          options: messageOptions,
-          promiseId: promiseId,
-        }, '*');
-
-        return promise;
-      }
-      return originalFetch.apply(window, fetchCallArgs);
-    }
-    return originalFetch.apply(window, fetchCallArgs);
-  };
-
-  window.addEventListener('message', function(event) {
-    if (event.data && event.data.type === 'resolveFetch') {
-      const { promiseId, response } = event.data;
-      if (pendingFetchResolvers[promiseId]) {
-        try {
-          const reconstructedResponse = new Response(response.body, {
-            status: response.status,
-            statusText: response.statusText,
-            headers: new Headers(response.headers),
-          });
-          pendingFetchResolvers[promiseId](reconstructedResponse);
-        } catch (error) {
-          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
-        }
-      }
-    }
-  });
-
-}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
-</script><script data-bard-client-injected="true">(function() {
-  const originalConsoleLog = console.log;
-  const originalConsoleError = console.error;
-
-    /**
-   * Normalizes an error event or a promise rejection reason into a structured error object.
-   * @param {*} errorEventOrReason The error object or reason.
-   * @return {object} Structured error data { message, name, stack }.
-   */
-  function getErrorObject(errorEventOrReason) {
-    if (errorEventOrReason instanceof Error) {
-      return {
-        message: errorEventOrReason.message,
-        name: errorEventOrReason.name,
-        stack: errorEventOrReason.stack,
-      };
-    }
-    // Fallback for non-Error objects.
-    try {
-      return {
-        message: JSON.stringify(errorEventOrReason),
-        name: 'UnknownErrorType',
-        stack: null,
-      };
-    } catch (e) {
-      return {
-        message: String(errorEventOrReason),
-        name: 'UnknownErrorTypeNonStringifiable',
-        stack: null,
-      };
-    }
-  }
-
-  /**
-   * Converts an array of arguments (from log/error) into a single string.
-   * Handles Error objects specially to include their message and stack.
-   * @param {Array<*>} args - Arguments passed to console methods.
-   * @return {string} A string representation of the arguments.
-   */
-  function stringifyArgs(args) {
-    return args
-      .map((arg) => {
-        if (arg instanceof Error) {
-          const {message, stack} = arg;
-          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
-        }
-        if (typeof arg === 'object' && arg !== null) {
-          try {
-            return JSON.stringify(arg);
-          } catch (error) {
-            return '[Circular Object]';
-          }
-        } else {
-          return String(arg);
-        }
-      })
-      .join(' ');
-  }
-
-  console.log = function(...args) {
-    const logString = stringifyArgs(args);
-    window.parent.postMessage({ type: 'log', message: logString }, '*');
-    originalConsoleLog.apply(console, args);
-  };
-
-  console.error = function(...args) {
-    let errorData;
-    if (args.length > 0 && args[0] instanceof Error) {
-      const err = args[0];
-      // If the first arg is an Error, capture its details.
-      errorData = {
-        type: 'error',
-        source: 'CONSOLE_ERROR',
-        ...getErrorObject(err),
-        rawArgsString: stringifyArgs(args.slice(1)),
-        timestamp: new Date().toISOString(),
-      };
-    } else {
-      // If not an Error object, treat all args as a general error message.
-      errorData = {
-        type: 'error',
-        source: 'CONSOLE_ERROR',
-        message: stringifyArgs(args),
-        name: 'ConsoleLoggedError',
-        stack: null,
-        timestamp: new Date().toISOString(),
-      };
-    }
-    window.parent.postMessage(errorData, '*');
-    originalConsoleError.apply(console, args);
-  };
-
-  // Listen for global unhandled synchronous errors.
-  window.addEventListener('error', function(event) {
-    const errorDetails = event.error ? getErrorObject(event.error) : {
-      message: event.message,
-      name: 'GlobalError',
-      stack: null,
-      filename: event.filename,
-      lineno: event.lineno,
-      colno: event.colno,
-    };
-
-    window.parent.postMessage({
-      type: 'error',
-      source: 'global',
-      ...errorDetails,
-      message: errorDetails.message || event.message,
-      timestamp: new Date().toISOString(),
-    }, '*');
-  });
-
-  // Listen for unhandled promise rejections (asynchronous errors).
-  window.addEventListener('unhandledrejection', function(event) {
-    const errorDetails = getErrorObject(event.reason);
-
-    window.parent.postMessage({
-      type: 'error',
-      source: 'unhandledrejection',
-      ...errorDetails,
-      message: errorDetails.message || 'Unhandled Promise Rejection',
-      timestamp: new Date().toISOString(),
-    }, '*');
-  });
-
-})();</script>
+<html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="mobile-web-app-capable" content="yes">
@@ -735,10 +141,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="globe" class="lucide lucide-globe w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
           <span>kaprasilai.pk</span>
         </button>
-        <button onclick="openGitHubConnectModal()" class="px-2.5 py-1.5 rounded-lg text-xs font-extrabold bg-gradient-to-r from-indigo-500 to-purple-600 text-white hover:from-indigo-600 hover:to-purple-700 shadow flex items-center gap-1 border border-indigo-400/40">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="git-branch" class="lucide lucide-git-branch w-3.5 h-3.5"><line x1="6" x2="6" y1="3" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg>
-          <span>GitHub Connect</span>
-        </button>
         <button onclick="openMobileInstallModal()" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 hover:bg-emerald-400 shadow flex items-center gap-1">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-3.5 h-3.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
           <span>Use on Phone</span>
@@ -764,10 +166,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </button>
         <button onclick="switchAppViewMode('mobile')" id="btnViewMobile" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold bg-amber-400 text-slate-950 shadow-xs transition">
           📱 Android App View
-        </button>
-        <button onclick="openGitHubConnectModal()" class="px-3 py-1 rounded-lg text-[11px] font-extrabold bg-gradient-to-r from-indigo-500 via-purple-600 to-pink-500 hover:from-indigo-600 hover:to-pink-600 text-white shadow-md border border-white/20 flex items-center gap-1 animate-pulse-subtle">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="upload-cloud" class="lucide lucide-upload-cloud w-3.5 h-3.5"><path d="M12 13v8"></path><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path><path d="m8 17 4-4 4 4"></path></svg>
-          <span>🚀 Website &amp; Android Online Krwao (v4.0)</span>
         </button>
         <button onclick="openDomainHostingModal()" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold bg-emerald-500 hover:bg-emerald-400 text-slate-950 shadow-xs flex items-center gap-1">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="globe" class="lucide lucide-globe w-3 h-3"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
@@ -1050,84 +448,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
   <!-- UNIVERSAL MODAL CONTAINER -->
   <div id="appModalOverlay" class="fixed inset-0 bg-slate-950/75 backdrop-blur-xs z-50 items-center justify-center p-4 hidden">
     <div id="appModalContent" class="bg-white rounded-2xl max-w-lg w-full max-h-[88vh] overflow-y-auto shadow-2xl border border-slate-200 p-5">
-        <div class="space-y-3">
-          <div class="flex items-center justify-between border-b border-slate-200 pb-2.5">
-            <div class="flex items-center gap-2">
-              <div class="w-8 h-8 rounded-xl bg-emerald-700 text-amber-300 flex items-center justify-center font-bold">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="upload-cloud" class="lucide lucide-upload-cloud w-4 h-4"><path d="M12 13v8"></path><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path><path d="m8 17 4-4 4 4"></path></svg>
-              </div>
-              <div>
-                <span class="text-[10px] font-extrabold uppercase bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">v4.0 NEW WEBSITE + ANDROID APK DEPLOYER</span>
-                <h3 class="text-sm font-extrabold text-slate-900">Publish New Website &amp; Android App Online</h3>
-              </div>
-            </div>
-            <button onclick="closeAppModal()" class="p-1 rounded-lg bg-slate-100 text-slate-600">✕</button>
-          </div>
-
-          <!-- What v4.0 Deploys Online -->
-          <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-[11px] text-emerald-950 space-y-1">
-            <div class="font-extrabold">🚀 1-Click se Kya Online Hoga (v4.0):</div>
-            <ul class="list-disc pl-4 space-y-0.5 leading-snug">
-              <li><strong>1. New Website Online (<code>kaprasilai.pk</code> &amp; GitHub Pages):</strong> Full Desktop &amp; Mobile Website + Network-First Service Worker (purana cache khud clear ho jayega).</li>
-              <li><strong>2. New Android App Online (<code>Kapra-Silai-v4.0.apk</code>):</strong> 100% Natural Fullscreen Android App (Package ID <code>com.stitchtech.kaprasilai.v4</code>, no conflict, no file error).</li>
-            </ul>
-          </div>
-
-          <!-- Instant Live Mobile Web App Link -->
-          <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 space-y-2 text-xs">
-            <div class="font-extrabold text-emerald-950 flex items-center justify-between">
-              <span>📱 @faheemrehan507-creator/kapra-silai-mobile</span>
-              <span class="text-[10px] bg-emerald-600 text-white px-1.5 py-0.5 rounded">PWA + APK</span>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-              <a href="https://faheemrehan507-creator.github.io/kapra-silai-mobile/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center text-[11px] shadow-2xs">
-                🌐 Open Live Mobile PWA (No APK Needed) ↗
-              </a>
-              <a href="https://github.com/faheemrehan507-creator/kapra-silai-mobile/actions" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 text-amber-300 font-bold text-center text-[11px]">
-                ⚙️ View GitHub Actions ↗
-              </a>
-              <a href="https://github.com/faheemrehan507-creator/kapra-silai-mobile/releases" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-bold text-center text-[11px] sm:col-span-2">
-                ⬇ Open Releases (Download Kapra-Silai-v3.0.apk) ↗
-              </a>
-            </div>
-            <button onclick="checkGitHubApkStatus()" class="w-full py-1.5 rounded-lg border border-emerald-600 text-emerald-800 font-bold text-[11px]">
-              ↻ Check Latest APK Build Status
-            </button>
-          </div>
-
-          <!-- Push v3.0 Fix -->
-          <div class="space-y-2 text-xs border-t border-slate-200 pt-2.5">
-            <div class="grid grid-cols-3 gap-2">
-              <div class="col-span-2">
-                <div class="flex items-center justify-between mb-1">
-                  <label class="text-[11px] font-bold text-slate-700">GitHub Token (<code>ghp_...</code>)</label>
-                  <a href="https://github.com/settings/tokens/new?scopes=repo,workflow&amp;description=Kapra+Silai+v3.0" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold text-indigo-600 underline">Get Token ↗</a>
-                </div>
-                <input id="ghTokenInput" type="password" value="" placeholder="Paste ghp_... token here" class="w-full p-2 rounded-xl border border-slate-300 bg-slate-50 font-mono text-xs">
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-slate-700 mb-1">Package ID</label>
-                <select id="ghAppSuffixInput" class="w-full p-2 rounded-xl border border-slate-300 bg-slate-50 font-mono text-xs">
-                  <option value="v4" selected="">.v4 (New)</option>
-                  <option value="v3">.v3</option>
-                  <option value="pro">.pro</option>
-                  <option value="pk">.pk</option>
-                </select>
-              </div>
-            </div>
-            <input id="ghRepoNameInput" type="hidden" value="kapra-silai-mobile">
-            <button onclick="connectAndPushToGitHub()" disabled="" class="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-700 via-brand-600 to-indigo-600 hover:from-emerald-800 hover:to-indigo-700 disabled:opacity-50 text-white font-extrabold text-xs shadow-md flex items-center justify-center gap-1.5">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="upload-cloud" class="lucide lucide-upload-cloud w-4 h-4"><path d="M12 13v8"></path><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path><path d="m8 17 4-4 4 4"></path></svg>
-              <span>Publishing New Website &amp; Android v4.0 Online...</span>
-            </button>
-          </div>
-
-          <!-- Live Console Output -->
-          <div class="space-y-1">
-            <div class="text-[10px] font-bold uppercase text-slate-400">GitHub Cloud Deployment Log</div>
-            <div id="ghLiveLogBox" class="bg-slate-950 text-emerald-300 font-mono text-[10px] p-2.5 rounded-xl max-h-32 overflow-y-auto space-y-0.5"><div class="py-0.5 border-b border-slate-800/60">[09:31:51] Authenticating with GitHub API (GET /user)...</div><div class="py-0.5 border-b border-slate-800/60">[09:31:52] Authenticated as @faheemrehan507-creator! Target Package ID: com.stitchtech.kaprasilai.v4</div><div class="py-0.5 border-b border-slate-800/60">[09:31:52] Checking repository faheemrehan507-creator/kapra-silai-mobile...</div></div>
-          </div>
-        </div>
       </div>
   </div>
 
@@ -1759,7 +1079,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     appState.isLoggedIn = true;
     appState.showPassword = false;
     appState.loginPhone = '03331531521';
-    appState.loginPassword = 'kaprasilai123';
+    appState.loginPassword = '';
     appState.signupName = '';
     appState.signupPhone = '';
     appState.signupCity = 'Multan';
@@ -1787,6 +1107,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     appState.cloudApiKey = '';
     appState.backendSection = 'overview';
 
+    // Passwords are never stored as plain text. We keep only a salted SHA-256 hash.
+    // NOTE: this is still a client-side demo store; real login must be checked on a server.
+    async function hashPassword(phone, password) {
+      const normalizedPhone = String(phone || '').replace(/\s+/g, '');
+      const data = new TextEncoder().encode('kapra-silai:' + normalizedPhone + ':' + password);
+      const digest = await crypto.subtle.digest('SHA-256', data);
+      return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
     function ensureExtendedBackendSchema() {
       if (!Array.isArray(db.users)) {
         db.users = [
@@ -1794,7 +1123,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             id: 'USR-101',
             name: 'Hamza Tariq',
             phone: '03331531521',
-            password: 'kaprasilai123',
             city: 'Multan',
             address: 'House 42-B, Street 4, Gulgasht Colony, Multan',
             walletBalance: 4500,
@@ -1802,6 +1130,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           }
         ];
       }
+      // Drop any plain-text passwords left in older saved data.
+      db.users.forEach(u => { if (u && 'password' in u) delete u.password; });
       if (!Array.isArray(db.savedAddresses)) {
         db.savedAddresses = [
           { id: 'ADDR-1', label: 'Home', city: 'Multan', text: 'House 42-B, Street 4, Gulgasht Colony, Multan', isDefault: true },
@@ -2344,7 +1674,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       `;
     }
 
-    function handleAuthSubmit() {
+    async function handleAuthSubmit() {
       ensureExtendedBackendSchema();
       if (appState.authMode === 'signup') {
         const name = (document.getElementById('authNameInput')?.value || '').trim();
@@ -2362,11 +1692,24 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           return;
         }
 
+        if (db.users.some(u => u.phone.replace(/\s+/g, '') === phone.replace(/\s+/g, ''))) {
+          showToast('Already Registered', 'This phone number already has an account. Please log in.', 'warning');
+          return;
+        }
+        let passwordHash;
+        try {
+          passwordHash = await hashPassword(phone, password);
+        } catch (e) {
+          showToast('Signup Failed', 'Secure password storage is not available in this browser.', 'warning');
+          return;
+        }
+        appState.signupPassword = '';
+
         const newUser = {
           id: 'USR-' + (101 + db.users.length),
           name,
           phone,
-          password,
+          passwordHash,
           city,
           address: address || `Main Boulevard, ${city}`,
           walletBalance: 500,
@@ -2396,6 +1739,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           return;
         }
         const matched = db.users.find(u => u.phone.replace(/\s+/g, '') === phone.replace(/\s+/g, ''));
+        if (matched && matched.passwordHash) {
+          const password = (document.getElementById('authPassInput')?.value || '').trim();
+          let ok = false;
+          try { ok = (await hashPassword(matched.phone, password)) === matched.passwordHash; } catch (e) { ok = false; }
+          if (!ok) {
+            showToast('Wrong Password', 'The password does not match this phone number.', 'warning');
+            return;
+          }
+        }
+        appState.loginPassword = '';
         if (matched) {
           db.currentUser.id = matched.id;
           db.currentUser.name = matched.name;
@@ -2499,10 +1852,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                 <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 pt-1">Website, Domain &amp; APK Tools</div>
                 <div class="grid grid-cols-2 gap-1.5 font-bold">
-                  <button onclick="closeAppModal(); openGitHubConnectModal();" class="p-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5">
-                    <i data-lucide="git-branch" class="w-4 h-4"></i>
-                    <span>GitHub Connect</span>
-                  </button>
                   <button onclick="closeAppModal(); openDomainHostingModal();" class="p-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 flex items-center gap-1.5">
                     <i data-lucide="globe" class="w-4 h-4"></i>
                     <span>kaprasilai.pk</span>
@@ -2559,9 +1908,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <div class="grid grid-cols-2 gap-2">
               <button onclick="closeAppModal(); switchRole('admin');" class="py-2.5 rounded-xl bg-slate-900 text-amber-300 font-extrabold text-xs">
                 📊 Open Website Backend CMS
-              </button>
-              <button onclick="closeAppModal(); openGitHubConnectModal();" class="py-2.5 rounded-xl bg-brand-700 text-white font-extrabold text-xs">
-                🚀 Push Live to GitHub &amp; APK
               </button>
             </div>
           </div>
@@ -2928,9 +2274,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <div class="flex items-center gap-1.5 shrink-0">
                   <button onclick="switchAppViewMode('website')" class="px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-[10px] border border-white/15">
                     💻 Website
-                  </button>
-                  <button onclick="openGitHubConnectModal()" class="px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-[10px] shadow">
-                    🚀 Online Krwao
                   </button>
                 </div>
               </div>
@@ -5245,9 +4588,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <button onclick="openDomainHostingModal()" class="px-2.5 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-[11px] shadow">
                   Host kaprasilai.pk
                 </button>
-                <button onclick="openGitHubConnectModal()" class="px-2.5 py-1.5 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white font-extrabold text-[11px] shadow">
-                  Build v3.0 APK
-                </button>
               </div>
             </div>
           </div>
@@ -6507,9 +5847,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <button onclick="switchRole('rider')" class="px-3.5 py-2 rounded-xl bg-emerald-400/20 hover:bg-emerald-400/30 text-emerald-300 border border-emerald-400/30 text-xs font-bold">
                 Rider App
               </button>
-              <button onclick="openGitHubConnectModal()" class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold shadow">
-                🚀 Make Live (kaprasilai.pk &amp; APK)
-              </button>
             </div>
           </div>
 
@@ -6939,9 +6276,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         document.body.appendChild(a);
         a.click();
         a.remove();
-        showToast('Saved HTML!', 'If your phone blocks local file:// URLs, use GitHub Connect for an https:// mobile app link.', 'success');
+        showToast('Saved HTML!', 'If your phone blocks local file:// URLs, open https://kaprasilai.pk in Chrome instead.', 'success');
       } catch (e) {
-        showToast('Use GitHub Connect', 'Tap GitHub Connect to get a permanent https:// mobile link.', 'info');
+        showToast('Open the Website', 'Open https://kaprasilai.pk in Chrome on your phone.', 'info');
       }
     }
 
@@ -6976,9 +6313,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <p class="text-[11px] text-indigo-900">
                 Because the new APK blocked on "Package Conflict", your phone was still opening the old Build #25 APK! Furthermore, v3.0 upgrades <code>MainActivity.kt</code> to use <strong><code>shouldInterceptRequest</code></strong> serving <code>https://appassets.kaprasilai.pk/index.html</code> directly from the APK's internal <code>InputStream</code>—eliminating <code>file://</code> blocks and <code>loadDataWithBaseURL</code> size limits across Android 7–15.
               </p>
-              <button onclick="closeAppModal(); openGitHubConnectModal();" class="w-full py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs shadow-xs">
-                🚀 Open v3.0 GitHub Builder (Push & Download v3.0 APK)
-              </button>
             </div>
 
             <!-- Fix 3: Instant PWA (Zero APK Needed) -->
@@ -6995,790 +6329,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                   ✓ Verify Local DB Data
                 </button>
               </div>
-            </div>
-          </div>
-        </div>
-      `;
-      overlay.classList.remove('hidden');
-      overlay.classList.add('flex');
-      if (window.lucide) lucide.createIcons();
-    }
-
-    // ============================================================================
-    // 13. LIVE GITHUB CLOUD CONNECTOR v3.0 (FIXED KEYSTORE + STREAM INTERCEPTOR)
-    // ============================================================================
-    const FIXED_DEBUG_KEYSTORE_B64 = "MIIKZgIBAzCCChAGCSqGSIb3DQEHAaCCCgEEggn9MIIJ+TCCBcAGCSqGSIb3DQEHAaCCBbEEggWtMIIFqTCCBaUGCyqGSIb3DQEMCgECoIIFQDCCBTwwZgYJKoZIhvcNAQUNMFkwOAYJKoZIhvcNAQUMMCsEFCtgkoNqCkXpTlPfN+gEgaeu9fv5AgInEAIBIDAMBggqhkiG9w0CCQUAMB0GCWCGSAFlAwQBKgQQO/aXWNcARl+d+NjAFCrn7wSCBNA2ewaljj3/fk5N6/x6V3BO9/+ZnPhPK0e4e/MpZaqWBnhlMAR64HtzDt7t11wk7NEjsJSDEV5luddQHzzm82H50bKE03MPrXd07s773WGrIZs8+vRTyypOOqbsdhN8F2+AVR9W4x7uVCNZuu1zhMA9CiXWg2mNhlTivVeqYWxPb2fyMFdcqMZZ2r51iYcjB4Sl3fyHsYGtIcpIuIdSESyKNzL0gRmDDfdtZyum30iK5++2q7vmTuLsuCfdmUORjuI4mFP5hCaz4meSpDLZC45EqCDc5OU0L26h0F3ps9pDEZrsizLgazWiF2gmqOaav19IF+981TfQm1VUH8Pf+9se7nclonR5NxqBxiKWfb5J7StW8oPdt6ie/8goEval6wiSuMTtl4Ur92i3EqC2TczzBxLde80Du1xnB8YN1zxEpfuprPo1N7aXPmv5hx4CIAlHupwtlvvuVFA7uuyc+ahAcCw50Hdw2bKA+yN+I43Bi6hmyLOyjLjz5wHbujppmuOIgb8gnOOgM40dUavGjIvpyTAuufxynZHD/dtKp2LPnbUzq1+D9RXzS94RgqqyIza1FKhHt6vPghu3+MH2ET3MeGcaEGY0R+4cyMS00MIsY3RXrt/W+QMI5OzTCY2CS3WRe2sUgcuGckCP76C2PumR0fxyRFu8XjZZI6pA1rzWQGhleKpoJ+fV2zVY8NrGbHGusksR1IA+ZwDBatYD92LrANASdwSW1fpUHKLjCjL4Fgann35uvGiSV0VkpDg0CxcffJ//0OMP4XEP2Gh4tFeDJC+TKyWBmcxPiGqomll2rf51oHMMcNV5EiBe02rEy4Kst3CG8+S3Ozhz9Yaco0Ilg0M2MXrV+gaYzJG2BwzkezdoSYSL8nQT7AOC25/XticD2IyfjiGc0L5FDZ3hDneeM2fFQn8AzBHK32b5cCv9O+fcvIprCClGOdsK1uM54RTWLM+ouxpPUq3fhndN36jT9qy9TjMjXmL3moMbymY+CMLxSRoxFSHqWRfVt0b+HwtOr82bu46X/5dVAEvA9ZWUBWoxqEuB/BMPd59uodB+vU2ibIf3m31h+0cdLkZQBA9XwpO0s72XJgp5v3/uW2YS1JX73rpIOPa46dT8BpZ/57TTmKhpHU77MF/YerdlEjJXJxgW3d1ti7sa49/tJZVScSE3ByQccvlYJfMwvaDMR6hkLdCJKQpH3bF5Ls2AQEamwr7b9eyPi4OYsUi5aFJ/aX4X3ilbCcDT/k3e753vowvAhCac2qfsGQkezxiLpKc5wIySBGmZQMUP0zziCNNU/UU2K0yDbAvSJ4atuRkiFwdM20niu/Mv79sgp8cMH1JPP4LYRC0syuJmNWwNDx8jYo18ANsIz33cocgBYACQeNwK69g8fWuI9r65fHocN0wnQxE05YbxBEahkhlCSpthwsvwWWZ5eHtpLzHyrLVk/YKtZmv+MeS3upoucjC36oE55r9WYC/r3C4L4b9bhEKQlMZI0aH6TAvL9nB12Qi55PGbfQvevP3SM0xpW6f893Tv2fF5rb+Vs/Xq6B0YWIpEh4GM1JV7utdXz8/6rvg92gsKty7SFa7x6UsLrPn3LD6JkLe5+IZDD6sOkJifcr1RwTmF7EfGxb8CsCdNI+pJ7DFSMC0GCSqGSIb3DQEJFDEgHh4AYQBuAGQAcgBvAGkAZABkAGUAYgB1AGcAawBlAHkwIQYJKoZIhvcNAQkVMRQEElRpbWUgMTc5MjEyNTk5MDM1MjCCBDEGCSqGSIb3DQEHBqCCBCIwggQeAgEAMIIEFwYJKoZIhvcNAQcBMGYGCSqGSIb3DQEFDTBZMDgGCSqGSIb3DQEFDDArBBRWY85xEBhiwl4edzIjJIABZpfMhgICJxACASAwDAYIKoZIhvcNAgkFADAdBglghkgBZQMEASoEELMs79FSRhRhToBPEV3OOMyAggOgVRGJfzAH5bKyEVGgG08GxRiBRP7Sf9G82irI1VkH8fHvE7SUhjeQ+QXh9BI5eU6KpSZE0eGRdhlH+YdPsRLaEjPI/UgiIC3bc2ICwveYAGBDJvkD+Vv3upgmExQ/N3Kz4XVmyTzx+K57iPe9yc6AAwB/loBbMnSAkgSWy8wjGPpW1TlxPFy1LJk3T4wAVBTspYVW6U9dp4BUavcB7UkG3321X2G/0rmBt9DgJxyMwA3kR3qQ8GJB3Mp3BYARDIZscJJlBP2X1JpxAcwhida2FLldG9j092KU64f9S22dO27OjK+GiHSSPFXl3OSnoqJhiEpfM4y51DenvcTUOX+g8zfxca3W19yATdB9TzOpAmnjLY4LhBHRn10WHhqQeUObiw77WTpIHSJLiqL42oGUdUyoIO3fkrOrBbNVFwXwUQV03FEDyDJRF5eBP7/SawD2OwVwDK+/kMhRI/edQnZhR6tpAEbtgZP9ldxJoddLPW5Krl9j2042AU6RlQhfu358xd0x6k4GegFOLMA3IfCT4lUQPaoQUMYOwM4sX1pUBKbT0f7tv/vm/UnZD/qBO1d9/ZUoRhL01me66LfXZeyM7GQ3paOnE2ueuQ8OPa4K5WpmIoYRmxydBkbyd8gRqfK6urx4NDnSFOk3ifDowNTnprwLlr4XgVm2ZmOUOcOSk831g1u08sNoKTrpK5RS1MjEASZ/KgxAoqlTKxqhFFPn9TdqaYZk7S1Yn+3wc1IoYw4Ke/KQYBwJYPJQS6WInMQwzVp/b/H6yCQ4AHy2KCeBne8Dndz1ysPW2elQeW110aKmCqLvFdjvhv1s/di/lZuYYeoAFcaFeGsMjIDJ8pEnLC88uBD2LXY8LP/5Bfvmm1e7DPDCOIfDTWCIjyWO/Kmpc8LI+x6yn5ASDa/TblkR8iQZ3pYpKAKRo9GXzbUHOPdRehSVjn/BOPoRI3NAJmRH/MxdWqbYsXQF+QnL/nwWDK1PAqRNrY/ugNPaOjfdjAIyxEowNZ6r0AE3sLOAZaJZdtWqvmLaEPRe1ESw3geQp9gdfpt0h0UqF4ug3LP6KIdZ2oQQO7I6Eql+H6KqvVQDFkK3uRem+mdhyFH0lz5Fj16Y/O2woXYP1sJVfOI4eKshiXsKI2FC8Rrnp5mWVSS5oZwy1f3L7uMcwB6OxRl/U94muM7QE8h8Ko3BzMFbtnIw3z+mYZD5XhYYrfoh9cYciS0tOXLQegdEA0YV0JWLLDBNMDEwDQYJYIZIAWUDBAIBBQAEII2BK/HAWAbiN4oy79++L3FCW0lPgeGLXryfEqC68ubHBBR/cHeRgVIRYDQtxlee1kDJvj1qGwICJxA=";
-
-    let ghState = {
-      token: '',
-      repoName: 'kapra-silai-mobile',
-      username: 'faheemrehan507-creator',
-      customDomain: 'kaprasilai.pk',
-      appIdSuffix: 'v4',
-      connected: false,
-      deploying: false,
-      logs: [
-        'v3.0 Complete Fix Ready:',
-        '1. Package Conflict Solved: Uses clean applicationId (com.stitchtech.kaprasilai.v3) + persistent RSA-2048 debug.keystore so updates never conflict.',
-        '2. File Error Solved: MainActivity.kt intercepts https://appassets.kaprasilai.pk/index.html via shouldInterceptRequest InputStream + build-apk.yml verifies assets inside the compiled APK.',
-        '3. Data Availability Solved: Pre-seeded offline DB + PWA Service Worker (sw.js) + manifest.json.'
-      ],
-      repoUrl: 'https://github.com/faheemrehan507-creator/kapra-silai-mobile',
-      pagesUrl: 'https://faheemrehan507-creator.github.io/kapra-silai-mobile/',
-      actionsUrl: 'https://github.com/faheemrehan507-creator/kapra-silai-mobile/actions',
-      releaseApkUrl: 'https://github.com/faheemrehan507-creator/kapra-silai-mobile/releases'
-    };
-
-    function loadGhState() {
-      try {
-        const saved = localStorage.getItem('KAPRA_GH_STATE_V30') || localStorage.getItem('KAPRA_GH_STATE_V28') || localStorage.getItem('KAPRA_GH_STATE_V1');
-        if (saved) {
-          const parsed = JSON.parse(saved);
-          if (parsed.token) ghState.token = parsed.token;
-          if (parsed.username) ghState.username = parsed.username;
-          if (parsed.repoName) ghState.repoName = parsed.repoName;
-          if (parsed.appIdSuffix) ghState.appIdSuffix = parsed.appIdSuffix;
-        }
-      } catch (e) {}
-    }
-
-    function saveGhState() {
-      try {
-        localStorage.setItem('KAPRA_GH_STATE_V30', JSON.stringify(ghState));
-      } catch (e) {}
-    }
-
-    function appendGhLog(msg) {
-      const ts = new Date().toTimeString().split(' ')[0];
-      ghState.logs.push(`[${ts}] ${msg}`);
-      const logBox = document.getElementById('ghLiveLogBox');
-      if (logBox) {
-        logBox.innerHTML = ghState.logs.map(l => `<div class="py-0.5 border-b border-slate-800/60">${escapeHtml(l)}</div>`).join('');
-        logBox.scrollTop = logBox.scrollHeight;
-      }
-    }
-
-    function getGitHubProjectFiles(cleanAppHtml, username, repoName, suffix) {
-      const pkgSuffix = (suffix || 'v3').replace(/[^a-z0-9]/gi, '').toLowerCase() || 'v3';
-      const fullAppId = `com.stitchtech.kaprasilai.${pkgSuffix}`;
-      const livePagesFallback = `https://${username || 'faheemrehan507-creator'}.github.io/${repoName || 'kapra-silai-mobile'}/`;
-
-      const workflowYml = `name: Build & Release Kapra Silai Android APK v3.0
-
-on:
-  push:
-    branches: [ "main", "master" ]
-  workflow_dispatch:
-
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
-concurrency:
-  group: apk-build-\${{ github.ref }}
-  cancel-in-progress: true
-
-jobs:
-  build-apk:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Install Persistent Signing Keystore (Prevents Update Package Conflict)
-        run: |
-          mkdir -p ~/.android
-          echo "${FIXED_DEBUG_KEYSTORE_B64}" | base64 -d > ~/.android/debug.keystore
-          cp -f ~/.android/debug.keystore android-app/app/debug.keystore
-
-      - name: Populate & Verify Android WebView Assets (100% Native Fullscreen Android App Mode)
-        run: |
-          mkdir -p android-app/app/src/main/assets
-          sed 's/<head>/<head><script>window.__FORCE_NATIVE_APK__=true;<\/script>/' index.html > android-app/app/src/main/assets/kapra_silai_app.html
-          cp -f android-app/app/src/main/assets/kapra_silai_app.html android-app/app/src/main/assets/index.html
-          ls -lh android-app/app/src/main/assets/
-          test -s android-app/app/src/main/assets/kapra_silai_app.html
-
-      - name: Set up JDK 17
-        uses: actions/setup-java@v4
-        with:
-          java-version: '17'
-          distribution: 'temurin'
-
-      - name: Setup Gradle 8.5
-        uses: gradle/actions/setup-gradle@v3
-        with:
-          gradle-version: '8.5'
-
-      - name: Build Signed APK
-        working-directory: ./android-app
-        run: gradle assembleDebug --no-daemon
-
-      - name: Verify HTML Asset Is Packaged Inside APK
-        run: |
-          unzip -l android-app/app/build/outputs/apk/debug/app-debug.apk | grep "assets/kapra_silai_app.html"
-          cp android-app/app/build/outputs/apk/debug/app-debug.apk android-app/app/build/outputs/apk/debug/Kapra-Silai-v4.0.apk
-          cp android-app/app/build/outputs/apk/debug/app-debug.apk android-app/app/build/outputs/apk/debug/Kapra-Silai-v3.0.apk
-
-      - name: Upload APK Artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: Kapra-Silai-Android-APK-v4.0
-          path: android-app/app/build/outputs/apk/debug/Kapra-Silai-v4.0.apk
-
-      - name: Publish Direct Download APK Release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v4.0.\${{ github.run_number }}
-          name: "Kapra Silai New Android APK v4.0 + Website (Build #\${{ github.run_number }})"
-          body: |
-            ### ✅ Kapra Silai v4.0 New Android APK + Live Website (Build #\${{ github.run_number }})
-            - **100% Natural Fullscreen Android App**: Opens directly as a native Android app (no browser bars, no phone bezel, emerald green & gold UI).
-            - **Zero Package Conflict**: Uses package ID \`${fullAppId}\` + persistent RSA-2048 signing keystore.
-            - **Live Website Updated**: [https://kaprasilai.pk](https://kaprasilai.pk) and [${livePagesFallback}](${livePagesFallback}) updated with the new Website!
-            - Tap **Kapra-Silai-v4.0.apk** below on your Android phone to download & install!
-          files: |
-            android-app/app/build/outputs/apk/debug/Kapra-Silai-v4.0.apk
-            android-app/app/build/outputs/apk/debug/Kapra-Silai-v3.0.apk
-            android-app/app/build/outputs/apk/debug/app-debug.apk
-`;
-
-      const settingsGradle = `pluginManagement {
-    repositories {
-        google()
-        mavenCentral()
-        gradlePluginPortal()
-    }
-}
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-    repositories {
-        google()
-        mavenCentral()
-    }
-}
-rootProject.name = "KapraSilai"
-include(":app")
-`;
-
-      const rootBuildGradle = `plugins {
-    id("com.android.application") version "8.2.2" apply false
-    id("org.jetbrains.kotlin.android") version "1.9.22" apply false
-}
-`;
-
-      const gradleProps = `org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
-android.useAndroidX=true
-kotlin.code.style=official
-android.nonTransitiveRClass=true
-`;
-
-      const appBuildGradle = `plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
-}
-
-android {
-    namespace = "com.stitchtech.kaprasilai"
-    compileSdk = 34
-
-    defaultConfig {
-        applicationId = "${fullAppId}"
-        minSdk = 24
-        targetSdk = 34
-        versionCode = 40
-        versionName = "4.0.0"
-    }
-
-    signingConfigs {
-        getByName("debug") {
-            val ksFile = file("debug.keystore")
-            if (ksFile.exists()) {
-                storeFile = ksFile
-                storePassword = "android"
-                keyAlias = "androiddebugkey"
-                keyPassword = "android"
-            }
-        }
-    }
-
-    buildTypes {
-        getByName("debug") {
-            signingConfig = signingConfigs.getByName("debug")
-        }
-    }
-
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
-    kotlinOptions {
-        jvmTarget = "17"
-    }
-}
-
-dependencies {
-    implementation("androidx.core:core-ktx:1.12.0")
-    implementation("androidx.appcompat:appcompat:1.6.1")
-    implementation("com.google.android.material:material:1.11.0")
-}
-`;
-
-      const manifestXml = `<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-
-    <application
-        android:allowBackup="true"
-        android:label="KapraSilai"
-        android:icon="@drawable/ic_launcher"
-        android:roundIcon="@drawable/ic_launcher"
-        android:supportsRtl="true"
-        android:usesCleartextTraffic="true"
-        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
-        <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:configChanges="orientation|screenSize|keyboardHidden">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
-    </application>
-</manifest>
-`;
-
-      const mainActivityKt = `package com.stitchtech.kaprasilai
-
-import android.annotation.SuppressLint
-import android.os.Bundle
-import android.webkit.WebChromeClient
-import android.webkit.WebResourceRequest
-import android.webkit.WebResourceResponse
-import android.webkit.WebSettings
-import android.webkit.WebView
-import android.webkit.WebViewClient
-import androidx.appcompat.app.AppCompatActivity
-import java.io.ByteArrayInputStream
-import java.io.InputStream
-
-class MainActivity : AppCompatActivity() {
-    private lateinit var webView: WebView
-
-    private fun openAppAssetStream(): InputStream {
-        val candidates = listOf("kapra_silai_app.html", "index.html")
-        for (name in candidates) {
-            try {
-                return assets.open(name)
-            } catch (_: Exception) {}
-        }
-        val fallback = """
-            <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-            <meta http-equiv="refresh" content="0;url=${livePagesFallback}"></head>
-            <body style="background:#0f172a;color:#fff;font-family:sans-serif;padding:24px;text-align:center;">
-            <h3>Loading Kapra Silai Cloud...</h3>
-            <p><a href="${livePagesFallback}" style="color:#fbbf24;">Tap here if not redirected</a></p>
-            </body></html>
-        """.trimIndent()
-        return ByteArrayInputStream(fallback.toByteArray(Charsets.UTF_8))
-    }
-
-    @SuppressLint("SetJavaScriptEnabled")
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        webView = WebView(this)
-        setContentView(webView)
-
-        val s: WebSettings = webView.settings
-        s.javaScriptEnabled = true
-        s.domStorageEnabled = true
-        s.databaseEnabled = true
-        s.allowFileAccess = true
-        s.allowContentAccess = true
-        s.loadWithOverviewMode = false
-        s.useWideViewPort = false
-        s.mixedContentMode = WebSettings.MIXED_CONTENT_ALWAYS_ALLOW
-
-        webView.webViewClient = object : WebViewClient() {
-            override fun shouldInterceptRequest(
-                view: WebView?,
-                request: WebResourceRequest?
-            ): WebResourceResponse? {
-                val url = request?.url?.toString() ?: return null
-                if (url.startsWith("https://appassets.kaprasilai.pk/")) {
-                    return WebResourceResponse(
-                        "text/html",
-                        "UTF-8",
-                        200,
-                        "OK",
-                        mapOf("Access-Control-Allow-Origin" to "*", "Cache-Control" to "no-store"),
-                        openAppAssetStream()
-                    )
-                }
-                return super.shouldInterceptRequest(view, request)
-            }
-        }
-        webView.webChromeClient = WebChromeClient()
-
-        // Load via virtual HTTPS asset origin — zero file:// errors, zero IPC string limits!
-        webView.loadUrl("https://appassets.kaprasilai.pk/index.html?apk=1")
-    }
-
-    @Deprecated("Deprecated in Java")
-    override fun onBackPressed() {
-        if (this::webView.isInitialized && webView.canGoBack()) {
-            webView.goBack()
-        } else {
-            super.onBackPressed()
-        }
-    }
-}
-`;
-
-      const pwaManifestJson = JSON.stringify({
-        name: "Kapra Silai (kaprasilai.pk)",
-        short_name: "KapraSilai",
-        description: "Your Fabric, Our Craft — AI-Powered Tailoring Marketplace",
-        start_url: "./index.html",
-        scope: "./",
-        display: "standalone",
-        background_color: "#065f46",
-        theme_color: "#065f46",
-        orientation: "portrait",
-        icons: [
-          { src: "./icon-hd.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" }
-        ]
-      }, null, 2);
-
-      const iconHdSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <rect width="512" height="512" rx="96" fill="#FF5554"/>
-  <text x="220" y="276" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="600" fill="#181212" text-anchor="middle" letter-spacing="0.5">KapraSilai</text>
-  <path d="M 372 232 C 392 232, 412 246, 412 266 C 412 282, 400 294, 388 294 C 376 294, 364 282, 364 266 C 364 246, 384 232, 404 232" fill="none" stroke="#6B3FA0" stroke-width="10" stroke-linecap="round"/>
-  <path d="M 358 232 Q 388 236 418 232" fill="none" stroke="#6B3FA0" stroke-width="9" stroke-linecap="round"/>
-</svg>`;
-
-      const pwaSwJs = `const CACHE_NAME = 'kapra-silai-v60';
-self.addEventListener('install', (e) => {
-  self.skipWaiting();
-  e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(['./', './index.html', './manifest.json'])));
-});
-self.addEventListener('activate', (e) => {
-  e.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
-});
-self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET') return;
-  e.respondWith(
-    fetch(e.request)
-      .then((res) => {
-        const clone = res.clone();
-        caches.open(CACHE_NAME).then((c) => c.put(e.request, clone)).catch(() => {});
-        return res;
-      })
-      .catch(() => caches.match(e.request))
-  );
-});
-`;
-
-      const readmeMd = `# Kapra Silai (StitchTech) v3.0 — Complete Android APK & PWA
-
-1. **Live Installable Mobile WebApp (PWA)**: [${livePagesFallback}](${livePagesFallback})
-2. **Fixed Android APK (v3.0 — Package ID \`${fullAppId}\`)**: Download \`Kapra-Silai-v3.0.apk\` from **Releases**!
-`;
-
-      const customDomain = (ghState.customDomain || 'kaprasilai.pk').trim().toLowerCase();
-      const cnameFile = customDomain + '\n';
-      const vercelJson = JSON.stringify({
-        version: 2,
-        name: "kapra-silai-pk",
-        cleanUrls: true,
-        rewrites: [{ source: "/(.*)", destination: "/index.html" }]
-      }, null, 2);
-      const netlifyToml = `[build]\n  publish = "."\n\n[[redirects]]\n  from = "/*"\n  to = "/index.html"\n  status = 200\n`;
-      const robotsTxt = `User-agent: *\nAllow: /\nSitemap: https://${customDomain}/sitemap.xml\n`;
-      const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://${customDomain}/</loc><priority>1.0</priority></url>\n</urlset>\n`;
-
-      // Note: index.html is uploaded once at root; build-apk.yml copies it into android-app/app/src/main/assets/
-      return [
-        { path: 'index.html', content: cleanAppHtml },
-        { path: 'CNAME', content: cnameFile },
-        { path: 'icon-hd.svg', content: iconHdSvg },
-        { path: 'manifest.json', content: pwaManifestJson },
-        { path: 'android-app/app/src/main/res/drawable/ic_launcher.xml', content: `<?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <path android:fillColor="#FF5554" android:pathData="M0,0h108v108h-108z"/>
-    <path android:strokeColor="#6B3FA0" android:strokeWidth="4.5" android:strokeLineCap="round" android:pathData="M34,42 Q54,46 74,42" />
-    <path android:strokeColor="#6B3FA0" android:strokeWidth="4.5" android:strokeLineCap="round" android:pathData="M42,43 C54,43 66,52 66,63 C66,72 60,78 54,78 C48,78 42,72 42,63 C42,52 54,43 66,43" />
-</vector>` },
-        { path: 'sw.js', content: pwaSwJs },
-        { path: 'vercel.json', content: vercelJson },
-        { path: 'netlify.toml', content: netlifyToml },
-        { path: 'robots.txt', content: robotsTxt },
-        { path: 'sitemap.xml', content: sitemapXml },
-        { path: 'android-app/settings.gradle.kts', content: settingsGradle },
-        { path: 'android-app/build.gradle.kts', content: rootBuildGradle },
-        { path: 'android-app/gradle.properties', content: gradleProps },
-        { path: 'android-app/app/build.gradle.kts', content: appBuildGradle },
-        { path: 'android-app/app/src/main/AndroidManifest.xml', content: manifestXml },
-        { path: 'android-app/app/src/main/java/com/stitchtech/kaprasilai/MainActivity.kt', content: mainActivityKt },
-        { path: '.github/workflows/build-apk.yml', content: workflowYml },
-        { path: 'README.md', content: readmeMd }
-      ];
-    }
-
-    function utf8ToBase64(str) {
-      return btoa(unescape(encodeURIComponent(str)));
-    }
-
-    async function ghApiFetch(path, token, options = {}) {
-      const res = await fetch(`https://api.github.com${path}`, {
-        ...options,
-        headers: {
-          'Accept': 'application/vnd.github+json',
-          'Authorization': `Bearer ${token}`,
-          'X-GitHub-Api-Version': '2022-11-28',
-          ...(options.headers || {})
-        }
-      });
-      const text = await res.text();
-      let data = {};
-      try { data = text ? JSON.parse(text) : {}; } catch (e) { data = { raw: text }; }
-      return { ok: res.ok, status: res.status, data };
-    }
-
-    async function connectAndPushToGitHub() {
-      const tokenInput = document.getElementById('ghTokenInput');
-      const repoInput = document.getElementById('ghRepoNameInput');
-      const suffixInput = document.getElementById('ghAppSuffixInput');
-      const token = (tokenInput ? tokenInput.value : ghState.token).trim();
-      const repoName = ((repoInput ? repoInput.value : ghState.repoName).trim() || 'kapra-silai-mobile').replace(/[^a-zA-Z0-9._-]/g, '-');
-      const suffix = ((suffixInput ? suffixInput.value : ghState.appIdSuffix).trim() || 'v3').replace(/[^a-z0-9]/gi, '').toLowerCase() || 'v3';
-
-      if (!token) {
-        showToast('GitHub Token Needed', 'Paste your GitHub Personal Access Token (ghp_... or github_pat_...) first.', 'warning');
-        return;
-      }
-
-      ghState.token = token;
-      ghState.repoName = repoName;
-      ghState.appIdSuffix = suffix;
-      ghState.deploying = true;
-      ghState.logs = [];
-      saveGhState();
-      openGitHubConnectModal();
-
-      try {
-        appendGhLog('Authenticating with GitHub API (GET /user)...');
-        const userRes = await ghApiFetch('/user', token);
-        if (!userRes.ok) {
-          ghState.deploying = false;
-          appendGhLog(`ERROR ${userRes.status}: ${userRes.data.message || 'Check token permissions'}`);
-          showToast('GitHub Auth Failed', userRes.data.message || 'Please check your Personal Access Token.', 'warning');
-          return;
-        }
-
-        const username = userRes.data.login;
-        ghState.username = username;
-        ghState.connected = true;
-        appendGhLog(`Authenticated as @${username}! Target Package ID: com.stitchtech.kaprasilai.${suffix}`);
-
-        // Check or create repository
-        appendGhLog(`Checking repository ${username}/${repoName}...`);
-        let repoCheck = await ghApiFetch(`/repos/${username}/${repoName}`, token);
-        if (!repoCheck.ok) {
-          const createRes = await ghApiFetch('/user/repos', token, {
-            method: 'POST',
-            body: JSON.stringify({
-              name: repoName,
-              description: 'Kapra Silai (StitchTech) v3.0 — Full-Stack Android App, PWA & Automated APK Builder',
-              private: false,
-              auto_init: true
-            })
-          });
-          if (!createRes.ok) {
-            ghState.deploying = false;
-            appendGhLog(`ERROR creating repo: ${createRes.data.message || createRes.status}`);
-            showToast('Repo Creation Error', createRes.data.message || 'Ensure token has repo scope.', 'warning');
-            return;
-          }
-          appendGhLog(`Created public repository: https://github.com/${username}/${repoName}`);
-          await new Promise(r => setTimeout(r, 1500));
-          repoCheck = await ghApiFetch(`/repos/${username}/${repoName}`, token);
-        }
-
-        const defaultBranch = (repoCheck.ok && repoCheck.data && repoCheck.data.default_branch) ? repoCheck.data.default_branch : 'main';
-
-        // Snapshot clean HTML with modal closed and token cleared from DOM input
-        const overlay = document.getElementById('appModalOverlay');
-        const wasOpen = overlay && !overlay.classList.contains('hidden');
-        const tokEl = document.getElementById('ghTokenInput');
-        const savedTokVal = tokEl ? tokEl.value : '';
-        if (tokEl) tokEl.setAttribute('value', '');
-        if (overlay) { overlay.classList.add('hidden'); overlay.classList.remove('flex'); }
-        const cleanHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-        if (wasOpen && overlay) { overlay.classList.remove('hidden'); overlay.classList.add('flex'); }
-        if (tokEl) tokEl.value = savedTokVal;
-
-        const files = getGitHubProjectFiles(cleanHtml, username, repoName, suffix);
-
-        // SINGLE ATOMIC COMMIT via Git Trees API
-        appendGhLog(`Fetching latest commit ref on branch '${defaultBranch}'...`);
-        const refRes = await ghApiFetch(`/repos/${username}/${repoName}/git/ref/heads/${defaultBranch}`, token);
-
-        let atomicSuccess = false;
-        if (refRes.ok && refRes.data && refRes.data.object && refRes.data.object.sha) {
-          const latestCommitSha = refRes.data.object.sha;
-          appendGhLog(`Base commit: ${latestCommitSha.slice(0, 7)}. Staging ${files.length} files...`);
-
-          const treeItems = [];
-          for (let i = 0; i < files.length; i++) {
-            const f = files[i];
-            appendGhLog(`Creating blob (${i + 1}/${files.length}): ${f.path}...`);
-            const blobRes = await ghApiFetch(`/repos/${username}/${repoName}/git/blobs`, token, {
-              method: 'POST',
-              body: JSON.stringify({
-                content: utf8ToBase64(f.content),
-                encoding: 'base64'
-              })
-            });
-            if (blobRes.ok && blobRes.data && blobRes.data.sha) {
-              treeItems.push({
-                path: f.path,
-                mode: '100644',
-                type: 'blob',
-                sha: blobRes.data.sha
-              });
-            }
-          }
-
-          if (treeItems.length === files.length) {
-            appendGhLog('Creating atomic Git Tree...');
-            const treeRes = await ghApiFetch(`/repos/${username}/${repoName}/git/trees`, token, {
-              method: 'POST',
-              body: JSON.stringify({
-                base_tree: latestCommitSha,
-                tree: treeItems
-              })
-            });
-
-            if (treeRes.ok && treeRes.data && treeRes.data.sha) {
-              const commitRes = await ghApiFetch(`/repos/${username}/${repoName}/git/commits`, token, {
-                method: 'POST',
-                body: JSON.stringify({
-                  message: `Deploy Kapra Silai v3.0 (No Conflict Package com.stitchtech.kaprasilai.${suffix} + Stream Asset Server)`,
-                  tree: treeRes.data.sha,
-                  parents: [latestCommitSha]
-                })
-              });
-
-              if (commitRes.ok && commitRes.data && commitRes.data.sha) {
-                const updateRefRes = await ghApiFetch(`/repos/${username}/${repoName}/git/refs/heads/${defaultBranch}`, token, {
-                  method: 'PATCH',
-                  body: JSON.stringify({
-                    sha: commitRes.data.sha,
-                    force: true
-                  })
-                });
-                if (updateRefRes.ok) {
-                  atomicSuccess = true;
-                  appendGhLog(`ATOMIC PUSH COMPLETE! Commit ${commitRes.data.sha.slice(0, 7)} pushed in 1 single operation!`);
-                }
-              }
-            }
-          }
-        }
-
-        if (!atomicSuccess) {
-          appendGhLog('Using sequential upload fallback...');
-          for (let i = 0; i < files.length; i++) {
-            const f = files[i];
-            appendGhLog(`Uploading (${i + 1}/${files.length}): ${f.path}...`);
-            const existing = await ghApiFetch(`/repos/${username}/${repoName}/contents/${f.path}`, token);
-            const bodyPayload = {
-              message: `Update ${f.path} (v3.0 Fix)`,
-              content: utf8ToBase64(f.content)
-            };
-            if (existing.ok && existing.data && existing.data.sha) {
-              bodyPayload.sha = existing.data.sha;
-            }
-            await ghApiFetch(`/repos/${username}/${repoName}/contents/${f.path}`, token, {
-              method: 'PUT',
-              body: JSON.stringify(bodyPayload)
-            });
-          }
-        }
-
-        // Enable GitHub Pages on default branch & bind custom domain kaprasilai.pk
-        const domainToBind = (ghState.customDomain || 'kaprasilai.pk').trim();
-        appendGhLog(`Ensuring Free GitHub Pages Hosting is active & binding ${domainToBind}...`);
-        await ghApiFetch(`/repos/${username}/${repoName}/pages`, token, {
-          method: 'POST',
-          body: JSON.stringify({
-            cname: domainToBind,
-            source: { branch: defaultBranch, path: '/' }
-          })
-        });
-        await ghApiFetch(`/repos/${username}/${repoName}/pages`, token, {
-          method: 'PUT',
-          body: JSON.stringify({
-            cname: domainToBind,
-            https_enforced: true,
-            source: { branch: defaultBranch, path: '/' }
-          })
-        });
-
-        ghState.repoUrl = `https://github.com/${username}/${repoName}`;
-        ghState.pagesUrl = `https://${username}.github.io/${repoName}/`;
-        ghState.actionsUrl = `https://github.com/${username}/${repoName}/actions`;
-        ghState.releaseApkUrl = `https://github.com/${username}/${repoName}/releases`;
-        ghState.deploying = false;
-        saveGhState();
-
-        appendGhLog('SUCCESS! v3.0 Atomic Commit pushed! Wait ~90 seconds and download Kapra-Silai-v3.0.apk from Releases!');
-        logApiCall('POST', `/github/${username}/${repoName}/v3-deploy`, 201, `Pushed v3.0 APK build (${suffix})`);
-        showToast('v3.0 Pushed to GitHub!', `Wait ~90s for Kapra-Silai-v3.0.apk in Releases!`, 'success');
-        openGitHubConnectModal();
-      } catch (err) {
-        ghState.deploying = false;
-        appendGhLog(`Network/API Error: ${err.message || err}`);
-        showToast('Connection Error', String(err.message || err), 'warning');
-      }
-    }
-
-    async function checkGitHubApkStatus() {
-      if (!ghState.username || !ghState.repoName) {
-        showToast('Connect GitHub First', 'Push your project first to check APK build status.', 'info');
-        return;
-      }
-      appendGhLog('Checking latest GitHub Actions APK build & Releases...');
-      const headers = ghState.token ? { 'Authorization': `Bearer ${ghState.token}` } : {};
-      const runsRes = await fetch(`https://api.github.com/repos/${ghState.username}/${ghState.repoName}/actions/runs?per_page=1`, { headers });
-      if (runsRes.ok) {
-        const runsData = await runsRes.json();
-        if (runsData.workflow_runs && runsData.workflow_runs.length > 0) {
-          const latestRun = runsData.workflow_runs[0];
-          appendGhLog(`Build #${latestRun.run_number}: status=${latestRun.status.toUpperCase()}, conclusion=${(latestRun.conclusion || 'building...').toUpperCase()}`);
-        }
-      }
-
-      const relRes = await fetch(`https://api.github.com/repos/${ghState.username}/${ghState.repoName}/releases/latest`, { headers });
-      if (relRes.ok) {
-        const relData = await relRes.json();
-        if (relData.assets && relData.assets.length > 0) {
-          const apkAsset = relData.assets[0];
-          ghState.releaseApkUrl = apkAsset.browser_download_url;
-          saveGhState();
-          appendGhLog(`LATEST APK READY (${relData.tag_name}): ${apkAsset.name} -> ${apkAsset.browser_download_url}`);
-          showToast(`APK ${relData.tag_name} Ready!`, `Tap Download ${apkAsset.name} below!`, 'success');
-          openGitHubConnectModal();
-          return;
-        }
-      }
-      showToast('Checking Build...', 'Wait ~90 seconds after pushing for v3.0 APK to appear in Releases.', 'info');
-    }
-
-    function openGitHubConnectModal() {
-      const overlay = document.getElementById('appModalOverlay');
-      const content = document.getElementById('appModalContent');
-      if (!overlay || !content) return;
-
-      content.innerHTML = `
-        <div class="space-y-3">
-          <div class="flex items-center justify-between border-b border-slate-200 pb-2.5">
-            <div class="flex items-center gap-2">
-              <div class="w-8 h-8 rounded-xl bg-emerald-700 text-amber-300 flex items-center justify-center font-bold">
-                <i data-lucide="upload-cloud" class="w-4 h-4"></i>
-              </div>
-              <div>
-                <span class="text-[10px] font-extrabold uppercase bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">v4.0 NEW WEBSITE + ANDROID APK DEPLOYER</span>
-                <h3 class="text-sm font-extrabold text-slate-900">Publish New Website &amp; Android App Online</h3>
-              </div>
-            </div>
-            <button onclick="closeAppModal()" class="p-1 rounded-lg bg-slate-100 text-slate-600">✕</button>
-          </div>
-
-          <!-- What v4.0 Deploys Online -->
-          <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-[11px] text-emerald-950 space-y-1">
-            <div class="font-extrabold">🚀 1-Click se Kya Online Hoga (v4.0):</div>
-            <ul class="list-disc pl-4 space-y-0.5 leading-snug">
-              <li><strong>1. New Website Online (<code>kaprasilai.pk</code> &amp; GitHub Pages):</strong> Full Desktop &amp; Mobile Website + Network-First Service Worker (purana cache khud clear ho jayega).</li>
-              <li><strong>2. New Android App Online (<code>Kapra-Silai-v4.0.apk</code>):</strong> 100% Natural Fullscreen Android App (Package ID <code>com.stitchtech.kaprasilai.${escapeHtml(ghState.appIdSuffix || 'v4')}</code>, no conflict, no file error).</li>
-            </ul>
-          </div>
-
-          <!-- Instant Live Mobile Web App Link -->
-          <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 space-y-2 text-xs">
-            <div class="font-extrabold text-emerald-950 flex items-center justify-between">
-              <span>📱 @${escapeHtml(ghState.username)}/${escapeHtml(ghState.repoName)}</span>
-              <span class="text-[10px] bg-emerald-600 text-white px-1.5 py-0.5 rounded">PWA + APK</span>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-              <a href="${escapeHtml(ghState.pagesUrl)}" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center text-[11px] shadow-2xs">
-                🌐 Open Live Mobile PWA (No APK Needed) ↗
-              </a>
-              <a href="${escapeHtml(ghState.actionsUrl)}" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 text-amber-300 font-bold text-center text-[11px]">
-                ⚙️ View GitHub Actions ↗
-              </a>
-              <a href="${escapeHtml(ghState.releaseApkUrl)}" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-bold text-center text-[11px] sm:col-span-2">
-                ⬇ Open Releases (Download Kapra-Silai-v3.0.apk) ↗
-              </a>
-            </div>
-            <button onclick="checkGitHubApkStatus()" class="w-full py-1.5 rounded-lg border border-emerald-600 text-emerald-800 font-bold text-[11px]">
-              ↻ Check Latest APK Build Status
-            </button>
-          </div>
-
-          <!-- Push v3.0 Fix -->
-          <div class="space-y-2 text-xs border-t border-slate-200 pt-2.5">
-            <div class="grid grid-cols-3 gap-2">
-              <div class="col-span-2">
-                <div class="flex items-center justify-between mb-1">
-                  <label class="text-[11px] font-bold text-slate-700">GitHub Token (<code>ghp_...</code>)</label>
-                  <a href="https://github.com/settings/tokens/new?scopes=repo,workflow&description=Kapra+Silai+v3.0" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold text-indigo-600 underline">Get Token ↗</a>
-                </div>
-                <input
-                  id="ghTokenInput"
-                  type="password"
-                  value="${escapeHtml(ghState.token)}"
-                  placeholder="Paste ghp_... token here"
-                  class="w-full p-2 rounded-xl border border-slate-300 bg-slate-50 font-mono text-xs"
-                >
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-slate-700 mb-1">Package ID</label>
-                <select id="ghAppSuffixInput" class="w-full p-2 rounded-xl border border-slate-300 bg-slate-50 font-mono text-xs">
-                  <option value="v4" ${ghState.appIdSuffix === 'v4' || !ghState.appIdSuffix ? 'selected' : ''}>.v4 (New)</option>
-                  <option value="v3" ${ghState.appIdSuffix === 'v3' ? 'selected' : ''}>.v3</option>
-                  <option value="pro" ${ghState.appIdSuffix === 'pro' ? 'selected' : ''}>.pro</option>
-                  <option value="pk" ${ghState.appIdSuffix === 'pk' ? 'selected' : ''}>.pk</option>
-                </select>
-              </div>
-            </div>
-            <input id="ghRepoNameInput" type="hidden" value="${escapeHtml(ghState.repoName)}">
-            <button
-              onclick="connectAndPushToGitHub()"
-              ${ghState.deploying ? 'disabled' : ''}
-              class="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-700 via-brand-600 to-indigo-600 hover:from-emerald-800 hover:to-indigo-700 disabled:opacity-50 text-white font-extrabold text-xs shadow-md flex items-center justify-center gap-1.5"
-            >
-              <i data-lucide="upload-cloud" class="w-4 h-4"></i>
-              <span>${ghState.deploying ? 'Publishing New Website & Android v4.0 Online...' : '🚀 Publish New Website & Build v4.0 Android APK Online'}</span>
-            </button>
-          </div>
-
-          <!-- Live Console Output -->
-          <div class="space-y-1">
-            <div class="text-[10px] font-bold uppercase text-slate-400">GitHub Cloud Deployment Log</div>
-            <div id="ghLiveLogBox" class="bg-slate-950 text-emerald-300 font-mono text-[10px] p-2.5 rounded-xl max-h-32 overflow-y-auto space-y-0.5">
-              ${ghState.logs.map(l => `<div class="py-0.5 border-b border-slate-800/60">${escapeHtml(l)}</div>`).join('')}
             </div>
           </div>
         </div>
@@ -7832,7 +6382,7 @@ self.addEventListener('fetch', (e) => {
         }
       } catch (e) {
         if (statusBox) {
-          statusBox.innerHTML = `<div class="text-slate-300">Add the 4 A-records below in your PKNIC / Cloudflare / HosterPK DNS manager, then push the CNAME file via GitHub Connect.</div>`;
+          statusBox.innerHTML = `<div class="text-slate-300">Add the 4 A-records below in your PKNIC / Cloudflare / HosterPK DNS manager. The CNAME file is already in the repo.</div>`;
         }
       }
     }
@@ -7861,7 +6411,7 @@ self.addEventListener('fetch', (e) => {
       const content = document.getElementById('appModalContent');
       if (!overlay || !content) return;
 
-      const ghPagesTarget = `${ghState.username || 'faheemrehan507-creator'}.github.io`;
+      const ghPagesTarget = 'faheemrehan507-creator.github.io';
 
       content.innerHTML = `
         <div class="space-y-3">
@@ -7903,13 +6453,10 @@ self.addEventListener('fetch', (e) => {
           <!-- Step 1 Button: Push CNAME to GitHub Pages -->
           <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-200 space-y-2 text-xs">
             <div class="font-extrabold text-indigo-950 flex items-center justify-between">
-              <span>🚀 Action 1: Push Website + <code>CNAME</code> (<code>kaprasilai.pk</code>) to GitHub</span>
+              <span>🚀 Action 1: Website + <code>CNAME</code> (<code>kaprasilai.pk</code>) on GitHub Pages</span>
               <span class="text-[10px] bg-indigo-600 text-white px-1.5 py-0.5 rounded">Auto-Configured</span>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-              <button onclick="closeAppModal(); openGitHubConnectModal();" class="py-2 px-3 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs shadow-xs">
-                1-Click Push to GitHub Pages
-              </button>
               <a href="https://dash.cloudflare.com/sign-up" target="_blank" rel="noopener noreferrer" class="py-2 px-3 rounded-lg bg-slate-900 hover:bg-slate-800 text-amber-300 font-extrabold text-xs text-center">
                 Open Free Cloudflare ↗
               </a>
@@ -8025,7 +6572,6 @@ self.addEventListener('fetch', (e) => {
 
       loadDatabase();
       ensureExtendedBackendSchema();
-      loadGhState();
       bootstrapFromLiveBackend(false);
       if (window.location.search.includes('view=website')) {
         switchAppViewMode('website');
