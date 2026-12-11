@@ -5,11 +5,11 @@
 
     <application
         android:allowBackup="true"
-        android:label="KapraSilai"
+        android:label="Kapra Silai"
         android:icon="@drawable/ic_launcher"
         android:roundIcon="@drawable/ic_launcher"
         android:supportsRtl="true"
-        android:usesCleartextTraffic="true"
+        android:usesCleartextTraffic="false"
         android:theme="@style/Theme.AppCompat.Light.NoActionBar">
         <activity
             android:name=".MainActivity"
