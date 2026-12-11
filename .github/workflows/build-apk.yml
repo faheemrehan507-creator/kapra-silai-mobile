@@ -1,7 +1,9 @@
-name: Build & Release Kapra Silai Android APK v3.0
+name: Build & Release Kapra Silai Android APK v4.0
 
 on:
   push:
+    branches: [ "main", "master" ]
+  pull_request:
     branches: [ "main", "master" ]
   workflow_dispatch:
 
@@ -30,7 +32,10 @@ jobs:
       - name: Populate & Verify Android WebView Assets (100% Native Fullscreen Android App Mode)
         run: |
           mkdir -p android-app/app/src/main/assets
-          sed 's/<head>/<head><script>window.__FORCE_NATIVE_APK__=true;</script>/' index.html > android-app/app/src/main/assets/kapra_silai_app.html
+          # Use | as the sed delimiter so the "/" in </script> does not end the expression,
+          # and only touch the first <head> in the file.
+          sed '0,/<head>/s|<head>|<head><script>window.__FORCE_NATIVE_APK__=true;</script>|' index.html > android-app/app/src/main/assets/kapra_silai_app.html
+          grep -q '__FORCE_NATIVE_APK__=true;</script>' android-app/app/src/main/assets/kapra_silai_app.html
           cp -f android-app/app/src/main/assets/kapra_silai_app.html android-app/app/src/main/assets/index.html
           ls -lh android-app/app/src/main/assets/
           test -s android-app/app/src/main/assets/kapra_silai_app.html
@@ -41,10 +46,10 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Setup Gradle 8.5
+      - name: Setup Gradle 8.14
         uses: gradle/actions/setup-gradle@v3
         with:
-          gradle-version: '8.5'
+          gradle-version: '8.14'
 
       - name: Build Signed APK
         working-directory: ./android-app
@@ -63,6 +68,7 @@ jobs:
           path: android-app/app/build/outputs/apk/debug/Kapra-Silai-v4.0.apk
 
       - name: Publish Direct Download APK Release
+        if: github.event_name != 'pull_request'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v4.0.${{ github.run_number }}
