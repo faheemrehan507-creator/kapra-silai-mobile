@@ -38,7 +38,7 @@ jobs:
       - name: Populate & Verify Android WebView Assets (100% Native Fullscreen Android App Mode)
         run: |
           mkdir -p android-app/app/src/main/assets
-          sed 's|<head>|<head><script>window.__FORCE_NATIVE_APK__=true;</script>|' index.html > android-app/app/src/main/assets/kapra_silai_app.html
+          sed 's/<head>/<head><script>window.__FORCE_NATIVE_APK__=true;</script>/' index.html > android-app/app/src/main/assets/kapra_silai_app.html
           cp -f android-app/app/src/main/assets/kapra_silai_app.html android-app/app/src/main/assets/index.html
           ls -lh android-app/app/src/main/assets/
           test -s android-app/app/src/main/assets/kapra_silai_app.html
