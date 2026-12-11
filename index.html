@@ -8044,4 +8044,1274 @@ self.addEventListener('fetch', (e) => {
     });
   </script>
 
+  <!-- ================================================================
+       KAPRA SILAI v5 UI LAYER — one responsive UI for app + website,
+       latest designs catalog, offers engine, refer & earn, partner hub.
+       Plain CSS (no Tailwind build needed) so it also works offline in the APK.
+       ================================================================ -->
+  <style id="ks5-style">
+    :root {
+      --ks-g950: #03241b; --ks-g900: #053b2c; --ks-g800: #075240; --ks-g700: #0a6b51; --ks-g600: #0e8a66; --ks-g100: #dcf3ea; --ks-g50: #f0faf5;
+      --ks-gold: #e3a92b; --ks-gold-soft: #fff4d6; --ks-rose: #e2506b; --ks-ink: #0f1d17; --ks-muted: #5b6b64; --ks-line: #e4ebe7;
+      --ks-bg: #f4f6f2; --ks-card: #ffffff; --ks-r: 18px; --ks-shadow: 0 1px 2px rgba(3,36,27,.06), 0 8px 24px rgba(3,36,27,.07);
+    }
+    .ks5, .ks5 * { box-sizing: border-box; }
+    .ks5 { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ks-ink); background: var(--ks-bg); min-height: 100dvh; padding-bottom: 24px; }
+    :where(.ks5) button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+    :where(.ks5) input, :where(.ks5) select { font: inherit; }
+    .ks5-wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    .ks5-sec { margin-top: 22px; }
+    .ks5-sec-h { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+    .ks5-sec-h h2 { font-size: 17px; font-weight: 800; letter-spacing: -.01em; margin: 0; }
+    .ks5-sec-h p { margin: 2px 0 0; font-size: 12px; color: var(--ks-muted); }
+    .ks5-link { font-size: 12.5px; font-weight: 700; color: var(--ks-g700); white-space: nowrap; }
+    .ks5-ico { width: 18px; height: 18px; display: inline-block; vertical-align: middle; }
+    .ks5-ico-sm { width: 14px; height: 14px; display: inline-block; vertical-align: middle; }
+
+    /* App header (mobile) */
+    .ks5-apphead { position: sticky; top: 0; z-index: 35; background: rgba(255,255,255,.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--ks-line); }
+    .ks5-apphead-in { display: flex; align-items: center; gap: 10px; height: 58px; }
+    .ks5-logo { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 17px; letter-spacing: -.02em; color: var(--ks-g900); }
+    .ks5-logo-mark { width: 34px; height: 34px; border-radius: 11px; background: linear-gradient(135deg, var(--ks-g700), var(--ks-g950)); color: #fff; display: grid; place-items: center; box-shadow: 0 4px 12px rgba(10,107,81,.35); }
+    .ks5-logo small { display: block; font-size: 10px; font-weight: 600; color: var(--ks-muted); letter-spacing: 0; margin-top: -2px; }
+    .ks5-iconbtn { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: var(--ks-g50); color: var(--ks-g900); position: relative; border: 1px solid var(--ks-line) !important; }
+    .ks5-dot { position: absolute; top: -4px; right: -4px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 9px; background: var(--ks-gold); color: #1d1300; font-size: 10px; font-weight: 800; display: grid; place-items: center; }
+    .ks5-chip-city { display: inline-flex; align-items: center; gap: 4px; padding: 7px 10px; border-radius: 999px; background: var(--ks-g50); border: 1px solid var(--ks-g100) !important; font-size: 12px; font-weight: 700; color: var(--ks-g800); }
+    .ks5-spacer { flex: 1; }
+
+    /* Desktop top nav (website) */
+    #ks5TopNav { display: none; position: sticky; top: 0; z-index: 45; background: rgba(255,255,255,.94); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--ks-line); font-family: 'Inter', system-ui, sans-serif; }
+    #ks5TopNav .ks5-nav-in { display: flex; align-items: center; gap: 22px; height: 66px; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    #ks5TopNav nav { display: flex; gap: 4px; }
+    #ks5TopNav nav button { padding: 8px 12px; border-radius: 10px; font-size: 13.5px; font-weight: 600; color: #334139; background: none; border: 0; cursor: pointer; font-family: inherit; }
+    #ks5TopNav nav button:hover { background: var(--ks-g50); color: var(--ks-g800); }
+    #ks5TopNav nav button.on { background: var(--ks-g50); color: var(--ks-g700); font-weight: 800; }
+    #ks5TopNav button { font-family: inherit; }
+
+    /* Buttons */
+    .ks5-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 12px 18px; border-radius: 14px; font-weight: 800; font-size: 14px; transition: transform .12s ease, box-shadow .2s ease, background .2s; white-space: nowrap; }
+    .ks5-btn:active { transform: scale(.98); }
+    .ks5-btn-pri { background: linear-gradient(135deg, var(--ks-g600), var(--ks-g800)); color: #fff !important; box-shadow: 0 6px 18px rgba(10,107,81,.32); }
+    .ks5-btn-gold { background: linear-gradient(135deg, #f5c451, var(--ks-gold)); color: #241700 !important; box-shadow: 0 6px 18px rgba(227,169,43,.35); }
+    .ks5-btn-ghost { background: rgba(255,255,255,.14); color: #fff !important; border: 1px solid rgba(255,255,255,.35) !important; }
+    .ks5-btn-line { background: #fff; color: var(--ks-g800) !important; border: 1.5px solid var(--ks-g100) !important; }
+    .ks5-btn-wa { background: #1fae5b; color: #fff !important; }
+    .ks5-btn-sm { padding: 8px 12px; font-size: 12.5px; border-radius: 11px; }
+    .ks5-btn-block { width: 100%; }
+
+    /* Search */
+    .ks5-search { display: flex; align-items: center; gap: 8px; background: #fff; border: 1.5px solid var(--ks-line); border-radius: 14px; padding: 0 12px; height: 46px; box-shadow: var(--ks-shadow); }
+    .ks5-search input { flex: 1; border: 0; outline: 0; background: transparent; font-size: 14px; color: var(--ks-ink); min-width: 0; }
+    .ks5-search:focus-within { border-color: var(--ks-g600); }
+
+    /* Hero */
+    .ks5-hero { position: relative; overflow: hidden; border-radius: 24px; background: radial-gradient(120% 140% at 0% 0%, #0f7d5d 0%, var(--ks-g900) 48%, var(--ks-g950) 100%); color: #fff; padding: 22px 18px; display: grid; gap: 18px; box-shadow: 0 18px 40px rgba(3,36,27,.25); }
+    .ks5-hero:after { content: ''; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(227,169,43,.35), transparent 65%); pointer-events: none; }
+    .ks5-pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 800; }
+    .ks5-pill-gold { background: var(--ks-gold); color: #241700; }
+    .ks5-pill-glass { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); color: #eafff6; }
+    .ks5-hero h1 { margin: 12px 0 8px; font-size: 27px; line-height: 1.12; font-weight: 800; letter-spacing: -.025em; }
+    .ks5-hero h1 em { font-style: normal; color: #ffd36b; }
+    .ks5-hero p { margin: 0; color: #cdebdf; font-size: 14px; line-height: 1.55; max-width: 520px; }
+    .ks5-hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .ks5-trust { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 16px; font-size: 12px; color: #cdebdf; font-weight: 600; }
+    .ks5-trust b { color: #fff; }
+    .ks5-hero-art { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; z-index: 1; }
+    .ks5-hero-art img { width: 100%; height: 170px; object-fit: cover; border-radius: 18px; border: 2px solid rgba(255,255,255,.18); }
+    .ks5-hero-art img:nth-child(2) { margin-top: 22px; }
+    .ks5-hero-badge { position: absolute; left: 10px; bottom: -8px; background: #fff; color: var(--ks-ink); border-radius: 14px; padding: 8px 12px; font-size: 12px; font-weight: 700; box-shadow: var(--ks-shadow); display: flex; align-items: center; gap: 8px; }
+    .ks5-hero-badge b { color: var(--ks-g700); }
+
+    /* Horizontal scrollers */
+    .ks5-scroll { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 16px 8px; margin: 0 -16px; scrollbar-width: none; }
+    .ks5-scroll::-webkit-scrollbar { display: none; }
+    .ks5-scroll > * { scroll-snap-align: start; flex: 0 0 auto; }
+
+    /* Offer cards */
+    .ks5-offer { width: 268px; border-radius: 20px; padding: 16px; color: #fff; position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 6px; min-height: 152px; }
+    .ks5-offer:before { content: ''; position: absolute; right: -30px; bottom: -40px; width: 140px; height: 140px; border-radius: 50%; background: rgba(255,255,255,.12); }
+    .ks5-offer .t { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; opacity: .9; }
+    .ks5-offer .v { font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
+    .ks5-offer .s { font-size: 12px; opacity: .9; line-height: 1.4; }
+    .ks5-offer .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; position: relative; z-index: 1; }
+    .ks5-code { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 10px; background: rgba(255,255,255,.18); border: 1.5px dashed rgba(255,255,255,.65) !important; font-weight: 800; font-size: 12.5px; letter-spacing: .04em; color: #fff; }
+    .ks5-offer .exp { font-size: 10.5px; opacity: .85; }
+    .ks5-of-green { background: linear-gradient(135deg, #0e8a66, #064d3a); }
+    .ks5-of-gold { background: linear-gradient(135deg, #d9951a, #9a5a07); }
+    .ks5-of-rose { background: linear-gradient(135deg, #e2506b, #9c1f45); }
+    .ks5-of-indigo { background: linear-gradient(135deg, #4f5bd5, #2a2f86); }
+    .ks5-of-teal { background: linear-gradient(135deg, #12a3a3, #0b5b66); }
+    .ks5-of-slate { background: linear-gradient(135deg, #334155, #0f172a); }
+
+    /* Category tiles */
+    .ks5-cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .ks5-cat { background: #fff; border-radius: 16px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 7px; border: 1px solid var(--ks-line) !important; font-size: 12px; font-weight: 700; color: var(--ks-ink); box-shadow: 0 1px 2px rgba(3,36,27,.04); transition: border-color .2s, transform .15s; }
+    .ks5-cat:hover { border-color: var(--ks-g600) !important; transform: translateY(-2px); }
+    .ks5-cat .ic { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; overflow: hidden; }
+    .ks5-cat .ic img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Chips */
+    .ks5-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+    .ks5-chips::-webkit-scrollbar { display: none; }
+    .ks5-chip { flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700; background: #fff; border: 1px solid var(--ks-line) !important; color: #334139; }
+    .ks5-chip.on { background: var(--ks-g800); color: #fff; border-color: var(--ks-g800) !important; }
+
+    /* Design cards */
+    .ks5-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .ks5-design { background: #fff; border-radius: 18px; overflow: hidden; border: 1px solid var(--ks-line); box-shadow: 0 1px 2px rgba(3,36,27,.04); display: flex; flex-direction: column; cursor: pointer; transition: transform .15s ease, box-shadow .2s ease; }
+    .ks5-design:hover { transform: translateY(-3px); box-shadow: var(--ks-shadow); }
+    .ks5-design .art { position: relative; aspect-ratio: 4 / 4.4; display: grid; place-items: center; overflow: hidden; }
+    .ks5-design .art svg { width: 78%; height: 88%; }
+    .ks5-design .tag { position: absolute; left: 8px; top: 8px; padding: 4px 8px; border-radius: 8px; font-size: 10px; font-weight: 800; letter-spacing: .03em; }
+    .ks5-design .tag.new { background: var(--ks-g800); color: #fff; }
+    .ks5-design .tag.hot { background: var(--ks-rose); color: #fff; }
+    .ks5-design .tag.eid { background: var(--ks-gold); color: #241700; }
+    .ks5-design .fav { position: absolute; right: 8px; top: 8px; width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.9); display: grid; place-items: center; color: var(--ks-rose); font-size: 14px; }
+    .ks5-design .body { padding: 10px 11px 12px; display: flex; flex-direction: column; gap: 3px; flex: 1; }
+    .ks5-design .nm { font-size: 13px; font-weight: 800; line-height: 1.3; }
+    .ks5-design .meta { font-size: 11px; color: var(--ks-muted); }
+    .ks5-design .pr { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 6px; }
+    .ks5-design .pr b { font-size: 13.5px; color: var(--ks-g700); }
+    .ks5-design .pr span { font-size: 10.5px; color: var(--ks-muted); }
+
+    /* Tailor cards */
+    .ks5-tailors { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .ks5-tailor { min-width: 0; background: #fff; border-radius: 18px; border: 1px solid var(--ks-line); padding: 12px; display: flex; gap: 12px; align-items: center; cursor: pointer; transition: border-color .2s; }
+    .ks5-tailor:hover { border-color: var(--ks-g600); }
+    .ks5-tailor img, .ks5-tailor .av { width: 62px; height: 62px; border-radius: 16px; object-fit: cover; flex: 0 0 auto; }
+    .ks5-tailor .av { display: grid; place-items: center; color: #fff; font-weight: 800; background: linear-gradient(135deg, var(--ks-g600), var(--ks-g900)); }
+    .ks5-tailor .nm { font-size: 13.5px; font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ks5-tailor .meta { font-size: 11.5px; color: var(--ks-muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ks5-badge { display: inline-flex; align-items: center; gap: 3px; padding: 3px 7px; border-radius: 7px; font-size: 10px; font-weight: 800; }
+    .ks5-badge-feat { background: var(--ks-gold-soft); color: #8a5a00; }
+    .ks5-badge-ver { background: var(--ks-g50); color: var(--ks-g700); }
+    .ks5-badge-wom { background: #fde8ee; color: #a3123a; }
+    .ks5-star { color: #e09a00; font-weight: 800; }
+
+    /* Refer banner */
+    .ks5-refer { border-radius: 22px; padding: 18px; background: linear-gradient(120deg, #fff7df 0%, #ffe9b0 100%); border: 1px solid #f3d98d; display: grid; gap: 14px; align-items: center; }
+    .ks5-refer h3 { margin: 0; font-size: 18px; font-weight: 800; color: #3d2a00; letter-spacing: -.01em; }
+    .ks5-refer p { margin: 4px 0 0; font-size: 13px; color: #6b5313; line-height: 1.5; }
+    .ks5-refer .acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .ks5-refcode { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 12px; background: #fff; border: 1.5px dashed #d6a21e !important; font-weight: 800; letter-spacing: .06em; color: #3d2a00; font-size: 13px; }
+
+    /* Steps */
+    .ks5-steps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .ks5-step { background: #fff; border: 1px solid var(--ks-line); border-radius: 16px; padding: 12px; }
+    .ks5-step .n { width: 28px; height: 28px; border-radius: 9px; background: var(--ks-g50); color: var(--ks-g700); font-weight: 800; display: grid; place-items: center; font-size: 13px; }
+    .ks5-step b { display: block; margin-top: 8px; font-size: 13px; }
+    .ks5-step span { font-size: 11.5px; color: var(--ks-muted); line-height: 1.45; display: block; margin-top: 2px; }
+
+    /* Partner CTA */
+    .ks5-partner { border-radius: 22px; padding: 18px; background: linear-gradient(135deg, #0f172a, #1e293b); color: #fff; display: grid; gap: 12px; }
+    .ks5-partner h3 { margin: 0; font-size: 18px; font-weight: 800; }
+    .ks5-partner p { margin: 4px 0 0; font-size: 13px; color: #cbd5e1; line-height: 1.5; }
+
+    /* Generic cards / stats */
+    .ks5-card { background: #fff; border: 1px solid var(--ks-line); border-radius: 18px; padding: 14px; }
+    .ks5-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .ks5-stat { background: #fff; border: 1px solid var(--ks-line); border-radius: 16px; padding: 12px; }
+    .ks5-stat .l { font-size: 11px; color: var(--ks-muted); font-weight: 600; }
+    .ks5-stat .v { font-size: 19px; font-weight: 800; margin-top: 3px; letter-spacing: -.02em; }
+    .ks5-stat .d { font-size: 10.5px; color: var(--ks-g700); font-weight: 700; margin-top: 2px; }
+    .ks5-pagehead { position: sticky; top: 0; z-index: 35; background: rgba(255,255,255,.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--ks-line); }
+    .ks5-pagehead .in { display: flex; align-items: center; gap: 10px; height: 56px; }
+    .ks5-pagehead h1 { font-size: 16px; font-weight: 800; margin: 0; flex: 1; }
+    .ks5-list { display: grid; gap: 8px; }
+    .ks5-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; padding: 10px 0; border-bottom: 1px solid var(--ks-line); }
+    .ks5-row:last-child { border-bottom: 0; }
+    .ks5-muted { color: var(--ks-muted); }
+    .ks5-green { color: var(--ks-g700); }
+    .ks5-empty { text-align: center; padding: 18px; color: var(--ks-muted); font-size: 13px; }
+    .ks5-wallet { border-radius: 22px; padding: 18px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #13906b, var(--ks-g900) 60%, var(--ks-g950)); box-shadow: 0 14px 30px rgba(3,36,27,.25); }
+    .ks5-wallet .bal { font-size: 30px; font-weight: 800; letter-spacing: -.02em; margin-top: 4px; }
+    .ks5-tier { height: 8px; border-radius: 8px; background: rgba(255,255,255,.2); overflow: hidden; margin-top: 10px; }
+    .ks5-tier > i { display: block; height: 100%; background: linear-gradient(90deg, #ffd36b, var(--ks-gold)); border-radius: 8px; }
+    .ks5-plan { border: 2px solid var(--ks-line); border-radius: 18px; padding: 14px; background: #fff; display: flex; flex-direction: column; gap: 6px; }
+    .ks5-plan.best { border-color: var(--ks-gold); background: #fffbef; }
+    .ks5-plan .p { font-size: 22px; font-weight: 800; }
+    .ks5-plan ul { margin: 4px 0 8px; padding-left: 18px; font-size: 12px; color: #3a4a43; line-height: 1.6; }
+    .ks5-select { width: 100%; height: 44px; border-radius: 12px; border: 1.5px solid var(--ks-line); padding: 0 10px; background: #fff; font-weight: 700; color: var(--ks-ink); }
+    .ks5-tabs { display: flex; gap: 6px; background: #e9eeea; padding: 4px; border-radius: 14px; }
+    .ks5-tabs button { flex: 1; padding: 9px; border-radius: 11px; font-weight: 800; font-size: 13px; color: #42524b; }
+    .ks5-tabs button.on { background: #fff; color: var(--ks-g800); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    .ks5-bar { display: flex; align-items: flex-end; gap: 6px; height: 110px; padding-top: 8px; }
+    .ks5-bar > div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; color: var(--ks-muted); }
+    .ks5-bar > div > i { display: block; width: 100%; max-width: 34px; border-radius: 7px 7px 3px 3px; background: linear-gradient(180deg, var(--ks-g600), var(--ks-g800)); }
+
+    /* Checkout injection (inside existing Tailwind screens) */
+    .ks5-co { border-radius: 16px; border: 1.5px solid var(--ks-g100); background: var(--ks-g50); padding: 12px; display: grid; gap: 8px; font-family: 'Inter', system-ui, sans-serif; color: var(--ks-ink); }
+    .ks5-co .hd { display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; font-weight: 800; }
+    .ks5-co .applied { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #fff; border: 1.5px dashed var(--ks-g600); border-radius: 12px; padding: 9px 10px; font-size: 12px; }
+    .ks5-co .applied b { color: var(--ks-g700); }
+    .ks5-co .inrow { display: flex; gap: 6px; }
+    .ks5-co input[type=text] { flex: 1; min-width: 0; height: 38px; border-radius: 10px; border: 1.5px solid var(--ks-line); padding: 0 10px; font-size: 12.5px; text-transform: uppercase; background: #fff; }
+    .ks5-co .wal { display: flex; align-items: center; justify-content: space-between; font-size: 12px; background: #fff; border-radius: 12px; padding: 9px 10px; border: 1px solid var(--ks-line); }
+    .ks5-share { margin-top: 14px; border-radius: 18px; padding: 14px; text-align: left; background: linear-gradient(120deg, #fff7df, #ffe9b0); border: 1px solid #f3d98d; font-family: 'Inter', system-ui, sans-serif; }
+    .ks5-share b { font-size: 14px; color: #3d2a00; }
+    .ks5-share p { margin: 4px 0 10px; font-size: 12px; color: #6b5313; }
+
+    /* Modal content */
+    .ks5-modal { font-family: 'Inter', system-ui, sans-serif; color: var(--ks-ink); display: grid; gap: 12px; }
+    .ks5-modal .art { border-radius: 18px; display: grid; place-items: center; height: 260px; }
+    .ks5-modal .art svg { height: 92%; }
+    .ks5-modal h3 { margin: 0; font-size: 19px; font-weight: 800; }
+    .ks5-modal ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.7; color: #3a4a43; }
+
+    /* Footer (website) */
+    .ks5-foot { margin-top: 30px; background: var(--ks-g950); color: #b9d8cc; padding: 28px 0 90px; font-size: 13px; }
+    .ks5-foot .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .ks5-foot h4 { color: #fff; font-size: 13px; margin: 0 0 8px; }
+    .ks5-foot a, .ks5-foot button { display: block; color: #b9d8cc; text-decoration: none; padding: 3px 0; font-size: 13px; text-align: left; }
+    .ks5-foot .copy { border-top: 1px solid rgba(255,255,255,.1); margin-top: 20px; padding-top: 14px; font-size: 12px; color: #86ad9e; }
+
+    /* New bottom nav */
+    #customerBottomNav.ks5-bnav { padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); justify-content: space-around; background: rgba(255,255,255,.96); }
+    .ks5-bnav button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 2px; border-radius: 12px; font-size: 10.5px; font-weight: 600; color: #64748b; background: none; border: 0; position: relative; font-family: 'Inter', system-ui, sans-serif; }
+    .ks5-bnav button.on { color: var(--ks-g700); font-weight: 800; }
+    .ks5-bnav button.on .ks5-ico { transform: translateY(-1px); }
+    .ks5-bnav button.on:before { content: ''; position: absolute; top: -6px; width: 26px; height: 3px; border-radius: 3px; background: var(--ks-g600); }
+    .ks5-bnav .ks5-dot { top: 0; right: calc(50% - 20px); }
+
+    /* ===== Responsive: tablet & desktop = same UI, wider grid ===== */
+    @media (min-width: 640px) {
+      .ks5-grid { grid-template-columns: repeat(3, 1fr); }
+      .ks5-cats { grid-template-columns: repeat(6, 1fr); }
+      .ks5-steps { grid-template-columns: repeat(4, 1fr); }
+      .ks5-tailors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ks5-stats { grid-template-columns: repeat(4, 1fr); }
+      .ks5-refer { grid-template-columns: 1fr auto; padding: 22px 24px; }
+      .ks5-partner { grid-template-columns: 1fr auto; align-items: center; padding: 22px 24px; }
+      .ks5-foot .cols { grid-template-columns: 2fr 1fr 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      #ks5TopNav { display: block; }
+      .ks5-apphead { display: none; }
+      #customerBottomNav, #customerBottomNav.ks5-bnav { display: none !important; }
+      .ks5-wrap { padding: 0 24px; }
+      .ks5-hero { grid-template-columns: 1.15fr .85fr; padding: 44px 44px; align-items: center; margin-top: 24px; }
+      .ks5-hero h1 { font-size: 44px; }
+      .ks5-hero p { font-size: 16px; }
+      .ks5-hero-art img { height: 260px; }
+      .ks5-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      .ks5-tailors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .ks5-sec { margin-top: 36px; }
+      .ks5-sec-h h2 { font-size: 22px; }
+      .ks5-scroll { overflow: visible; flex-wrap: wrap; margin: 0; padding: 0; }
+      .ks5-offer { width: calc(25% - 9px); }
+      .ks5-foot { padding-bottom: 30px; }
+      /* Existing (Tailwind) screens: centre them as a clean card on wide screens */
+      #appMainViewport { background: var(--ks-bg) !important; padding-bottom: 0 !important; }
+      #appMainViewport > div:not(.ks5) { max-width: 760px; margin: 24px auto 40px; border-radius: 24px; box-shadow: var(--ks-shadow); border: 1px solid var(--ks-line); overflow: visible; }
+      #appMainViewport > div:not(.ks5) .sticky.top-0 { border-radius: 24px 24px 0 0; }
+    }
+    @media (min-width: 1280px) { .ks5-grid.ks5-grid-5 { grid-template-columns: repeat(5, 1fr); } }
+  </style>
+  <script id="ks5-app">
+    // ============================================================================
+    // KAPRA SILAI v5 — ONE UI FOR APP + WEBSITE, LATEST DESIGNS, OFFERS, GROWTH
+    // Loaded after the main script. It wraps a few existing functions instead of
+    // rewriting them, so the original 18-screen booking flow keeps working.
+    // New screens: 19 Designs, 20 Offers, 21 Refer & Earn, 22 Partner Hub.
+    // ============================================================================
+    const KS5_SITE = 'https://kaprasilai.pk';
+    const KS5_COMMISSION = 0.15; // platform commission per order (same rate the booking flow already records)
+    const KS5_REF_REWARD = 200;  // wallet credit to the referrer when a friend's first order is booked
+    const KS5_REVIEW_REWARD = 50; // wallet credit for reviewing a delivered order
+
+    const KS5_ICONS = {
+      home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>',
+      shirt: '<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>',
+      tag: '<path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1.2" fill="currentColor"/>',
+      package: '<path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/>',
+      user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+      search: '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+      bell: '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+      menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+      pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+      gift: '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
+      share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
+      copy: '<rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
+      chat: '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
+      star: '<path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" fill="currentColor"/>',
+      scissors: '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/>',
+      check: '<path d="M20 6 9 17l-5-5"/>',
+      back: '<path d="m12 19-7-7 7-7M19 12H5"/>',
+      spark: '<path d="M12 3l1.9 5.8L20 10.7l-5.8 1.9L12 18.5l-1.9-5.9L4 10.7l6.1-1.9z"/>',
+      trend: '<path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/>',
+      wallet: '<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>',
+      crown: '<path d="m2 7 4.5 4L12 4l5.5 7L22 7l-2 12H4Z"/>',
+      store: '<path d="M3 9h18l-1.5-5h-15Z"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/>',
+      chev: '<path d="m9 18 6-6-6-6"/>',
+      truck: '<path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/>',
+      shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/>',
+      clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+      x: '<path d="M18 6 6 18M6 6l12 12"/>'
+    };
+    function ks5Icon(name, cls = 'ks5-ico') {
+      return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${KS5_ICONS[name] || ''}</svg>`;
+    }
+    function ks5Pkr(n) { return 'PKR ' + Math.round(Number(n) || 0).toLocaleString('en-PK'); }
+
+    // ---------------------------------------------------------------------------
+    // Latest designs catalog (starter list; edit freely — prices are "from" prices)
+    // ---------------------------------------------------------------------------
+    const KS5_DESIGNS = [
+      { id: 'M-01', name: 'Classic Ban-Collar Shalwar Kameez', cat: 'Men', occasion: 'Daily', kind: 'kameez', c: ['#f4f1e8', '#c9b98f', '#f4f1e8', '#eef3ee'], tag: 'new', tagText: 'NEW 2026', price: 1650, days: 5, srv: "Men's Stitching", sub: "Men's Classic Shalwar Kameez", add: 0, feats: ['Ban collar with studs', 'Round daman, side pockets', 'Double silai on request'] },
+      { id: 'M-02', name: 'Kurta Pajama, Chinese Collar', cat: 'Men', occasion: 'Eid', kind: 'kurta', c: ['#cfe3f5', '#5b86b0', '#f5f5f2', '#eef4fa'], tag: 'eid', tagText: 'EID 2027', price: 1700, days: 5, srv: "Men's Stitching", sub: 'Smart Fitted Kurta & Straight Pajama', add: 0, feats: ['Mandarin collar, hidden placket', 'Straight pajama with pockets', 'Slim or regular fit'] },
+      { id: 'M-03', name: 'Jamawar Waistcoat Set', cat: 'Men', occasion: 'Wedding', kind: 'waistcoat', c: ['#f4f1e8', '#1f2937', '#f4f1e8', '#f6f1e6'], tag: 'hot', tagText: 'TRENDING', price: 2300, days: 6, srv: "Men's Stitching", sub: 'Bespoke Ethnic Waistcoat (Jamawar / Suiting)', add: 650, feats: ['Jamawar or suiting waistcoat', 'Matching kameez shalwar', 'Brass or covered buttons'] },
+      { id: 'M-04', name: 'Prince Coat for Barat & Walima', cat: 'Men', occasion: 'Wedding', kind: 'coat', c: ['#1e2a4a', '#d4af37', '#f4f1e8', '#eef0f6'], tag: 'hot', tagText: 'WEDDING', price: 4450, days: 7, srv: "Men's Stitching", sub: '2-Piece Executive Formal Suit', add: 2800, feats: ['Standing collar, 7 button front', 'Lined, structured shoulders', 'Churidar or trouser bottom'] },
+      { id: 'M-05', name: 'Boski Double-Silai Suit', cat: 'Men', occasion: 'Eid', kind: 'kameez', c: ['#ead7b0', '#a88748', '#ead7b0', '#f7f0e2'], tag: 'eid', tagText: 'EID 2027', price: 2100, days: 6, srv: "Men's Stitching", sub: 'Luxury Spun Silk / Boski Double-Silai Suit', add: 450, feats: ['Double silai finishing', 'Shirt collar or ban', 'Antique buttons'] },
+      { id: 'M-06', name: '2-Piece Executive Suit', cat: 'Men', occasion: 'Office', kind: 'suit', c: ['#3b4250', '#c7ccd6', '#3b4250', '#eef0f3'], tag: 'new', tagText: 'NEW 2026', price: 4450, days: 7, srv: "Men's Stitching", sub: '2-Piece Executive Formal Suit', add: 2800, feats: ['Notch lapel, 2 button', 'Half canvas, side vents', 'Flat-front trousers'] },
+      { id: 'W-01', name: '3-Piece Lawn Straight Shirt', cat: 'Women', occasion: 'Daily', kind: 'straight', c: ['#bfe7d6', '#e2789a', '#f7e9ef', '#eef8f3'], tag: 'new', tagText: 'NEW 2026', price: 2000, days: 5, srv: "Women's Stitching", sub: "Women's 3-Piece Lawn Suit (Lace & Piping)", add: 0, feats: ['Lace and piping on daman', 'Straight trouser', 'Dupatta hemming'] },
+      { id: 'W-02', name: 'Angrakha Frock with Organza Dupatta', cat: 'Women', occasion: 'Wedding', kind: 'frock', c: ['#7a1631', '#e7b84f', '#7a1631', '#f8ecef'], tag: 'hot', tagText: 'TRENDING', price: 2800, days: 6, srv: "Women's Stitching", sub: 'Chiffon / Organza Party Wear with Magzi', add: 800, feats: ['Angrakha wrap bodice', 'Kalidar flare', 'Gota and magzi finishing'] },
+      { id: 'W-03', name: 'Short Kurti & Gharara (Mehndi)', cat: 'Women', occasion: 'Wedding', kind: 'gharara', c: ['#f1b62f', '#2f7a4e', '#f1b62f', '#fdf5e1'], tag: 'hot', tagText: 'MEHNDI', price: 4500, days: 7, srv: "Women's Stitching", sub: 'Bridal Nikah Gharara / Lehenga / Angrakha', add: 2500, feats: ['Short kurti with side slits', 'Gota band at the knee', 'Lined gharara'] },
+      { id: 'W-04', name: 'Chiffon Party Wear Maxi', cat: 'Women', occasion: 'Party', kind: 'frock', c: ['#0f6b52', '#f3d27a', '#0f6b52', '#eaf6f1'], tag: 'new', tagText: 'NEW 2026', price: 2800, days: 6, srv: "Women's Stitching", sub: 'Chiffon / Organza Party Wear with Magzi', add: 800, feats: ['Floor-length flare', 'Embellished neckline', 'Full lining'] },
+      { id: 'W-05', name: 'Modest Abaya, Custom Fit', cat: 'Women', occasion: 'Daily', kind: 'abaya', c: ['#1b1b1f', '#b7925a', '#1b1b1f', '#f1efec'], tag: 'new', tagText: 'NEW 2026', price: 2300, days: 5, srv: "Women's Stitching", sub: 'Modest Abaya / Kaftan Custom Fit', add: 300, feats: ['Your exact length and sleeve', 'Contrast cuff trim', 'Front open or closed'] },
+      { id: 'W-06', name: 'Embroidered Shirt & Cigarette Trouser', cat: 'Women', occasion: 'Office', kind: 'straight', c: ['#d9cdf2', '#6d4fb0', '#f3f0f8', '#f4f1fa'], tag: 'eid', tagText: 'EID 2027', price: 1800, days: 5, srv: "Women's Stitching", sub: '2-Piece Embroidered Shirt & Cigarette Trouser', add: -200, feats: ['Embroidered front panel', 'Cigarette trouser', 'Office-ready fit'] },
+      { id: 'B-01', name: 'Bridal Lehenga / Nikah Gharara', cat: 'Bridal', occasion: 'Wedding', kind: 'gharara', c: ['#b3122e', '#e8c15a', '#b3122e', '#fbecee'], tag: 'hot', tagText: 'BRIDAL', price: 6300, days: 7, srv: "Women's Stitching", sub: 'Bridal Nikah Gharara / Lehenga / Angrakha', add: 2500, feats: ['Heavy dupatta finishing', 'Can-can or lined flare', 'Trial fitting included'] },
+      { id: 'B-02', name: 'Walima Maxi Gown', cat: 'Bridal', occasion: 'Wedding', kind: 'frock', c: ['#ead9c0', '#b48a4a', '#ead9c0', '#f8f2e9'], tag: 'new', tagText: 'NEW 2026', price: 6300, days: 7, srv: "Women's Stitching", sub: 'Bridal Nikah Gharara / Lehenga / Angrakha', add: 2500, feats: ['Long trail option', 'Sweetheart or round neck', 'Trial fitting included'] },
+      { id: 'K-01', name: 'Boys Kurta & Waistcoat', cat: 'Kids', occasion: 'Eid', kind: 'kidsvest', c: ['#f4f1e8', '#28406b', '#f4f1e8', '#eef2f8'], tag: 'eid', tagText: 'EID 2027', price: 1900, days: 5, srv: "Kids' Stitching", sub: 'Boys Waistcoat & Kurta Combo', add: 700, feats: ['Ages 2 to 14', 'Matching father-son sets', 'Soft lining'] },
+      { id: 'K-02', name: 'Girls Festive Frock & Sharara', cat: 'Kids', occasion: 'Eid', kind: 'kidsfrock', c: ['#f6a3c0', '#f2c94c', '#f6a3c0', '#fdf0f5'], tag: 'eid', tagText: 'EID 2027', price: 1500, days: 5, srv: "Kids' Stitching", sub: 'Girls Festive Kurti & Sharara Set', add: 300, feats: ['Ages 2 to 14', 'Gota lace finishing', 'Comfort lining'] }
+    ];
+
+    // Flat fashion illustrations (inline SVG so they work offline in the APK)
+    function ks5GarmentSvg(d) {
+      const [m, a, b] = d.c;
+      const sh = 'rgba(0,0,0,.10)';
+      const stroke = 'rgba(0,0,0,.28)';
+      const hanger = `<path d="M100 8c-6 0-8 8-2 10l2 2" fill="none" stroke="#9aa5a0" stroke-width="2.5" stroke-linecap="round"/><path d="M58 40 100 22l42 18" fill="none" stroke="#9aa5a0" stroke-width="3" stroke-linecap="round"/>`;
+      const sleevesLong = `<path d="M70 38 48 46 28 132 44 136 62 74Z" fill="${m}" stroke="${stroke}"/><path d="M130 38 152 46 172 132 156 136 138 74Z" fill="${m}" stroke="${stroke}"/>`;
+      const cuffs = `<path d="M28 132 44 136 43 141 27 137Z" fill="${a}"/><path d="M172 132 156 136 157 141 173 137Z" fill="${a}"/>`;
+      let body = '';
+      if (d.kind === 'kameez' || d.kind === 'kurta' || d.kind === 'waistcoat') {
+        const hem = d.kind === 'kurta' ? 150 : 176;
+        body = sleevesLong + cuffs +
+          (d.kind === 'kurta'
+            ? `<path d="M74 ${hem - 4} 126 ${hem - 4} 124 230 106 230 100 172 94 230 76 230Z" fill="${b}" stroke="${stroke}"/>`
+            : `<path d="M66 ${hem - 6}h68l12 54h-30l-16-36-16 36H54Z" fill="${b}" stroke="${stroke}"/>`) +
+          `<path d="M70 38 Q100 50 130 38 L140 70 140 ${hem} Q120 ${hem - 8} 112 ${hem - 2} L100 ${hem - 2} 88 ${hem - 2} Q80 ${hem - 8} 60 ${hem} L60 70Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M60 ${hem - 18} 60 ${hem}M140 ${hem - 18} 140 ${hem}" stroke="${stroke}"/>` +
+          `<path d="M88 38h24l-2 9H90Z" fill="${a}"/><path d="M100 47v42" stroke="${a}" stroke-width="2"/>` +
+          `<circle cx="100" cy="58" r="2" fill="${a}"/><circle cx="100" cy="70" r="2" fill="${a}"/><circle cx="100" cy="82" r="2" fill="${a}"/>` +
+          `<path d="M60 70 Q70 120 64 ${hem}" stroke="${sh}" stroke-width="6" fill="none"/>`;
+        if (d.kind === 'waistcoat') {
+          body += `<path d="M72 40h14l14 44 14-44h14l10 22v62l-38 6-38-6V62Z" fill="${a}" stroke="rgba(0,0,0,.4)"/>` +
+            `<path d="M84 44q16 30 16 40q0-10 16-40" fill="none" stroke="#d4af37" stroke-width="1.5"/>` +
+            `<circle cx="100" cy="94" r="2.2" fill="#d4af37"/><circle cx="100" cy="104" r="2.2" fill="#d4af37"/><circle cx="100" cy="114" r="2.2" fill="#d4af37"/>` +
+            `<path d="M70 98h12M118 98h12" stroke="#d4af37" stroke-width="1.5"/>`;
+        }
+      } else if (d.kind === 'coat') {
+        body = sleevesLong + cuffs +
+          `<path d="M78 186h44l-2 44h-14l-6-36-6 36H80Z" fill="${b}" stroke="${stroke}"/>` +
+          `<path d="M70 38 Q100 48 130 38 L142 72 144 192 H56 L58 72Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M88 36h24v10H88Z" fill="${m}" stroke="${a}" stroke-width="1.5"/><path d="M100 46v146" stroke="${a}" stroke-width="1.5"/>` +
+          [58, 76, 94, 112, 130, 148, 166].map(y => `<circle cx="100" cy="${y}" r="2.6" fill="${a}"/>`).join('') +
+          `<path d="M58 80 Q66 140 60 190" stroke="${sh}" stroke-width="7" fill="none"/><path d="M116 96h18" stroke="${a}" stroke-width="2"/>`;
+      } else if (d.kind === 'suit') {
+        body = `<path d="M70 38 48 46 32 132 48 136 62 74Z" fill="${m}" stroke="${stroke}"/><path d="M130 38 152 46 168 132 152 136 138 74Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M70 132h60l-2 98h-22l-6-70-6 70H72Z" fill="${b}" stroke="${stroke}"/>` +
+          `<path d="M70 38 Q100 46 130 38 L142 72 140 142 H60 L58 72Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M88 40 100 96 112 40Z" fill="#f8fafc"/><path d="M96 44h8l-2 8 4 34-6 8-6-8 4-34Z" fill="#8a1f2b"/>` +
+          `<path d="M86 40 78 70 92 76 100 100M114 40 122 70 108 76 100 100" fill="none" stroke="${a}" stroke-width="1.6"/>` +
+          `<circle cx="100" cy="112" r="2.4" fill="${a}"/><circle cx="100" cy="126" r="2.4" fill="${a}"/><path d="M114 116h16M70 116h14" stroke="${a}" stroke-width="1.5"/>`;
+      } else if (d.kind === 'straight') {
+        body = `<path d="M74 40 56 50 40 112 54 116 66 76Z" fill="${m}" stroke="${stroke}"/><path d="M126 40 144 50 160 112 146 116 134 76Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M40 112 54 116 53 121 39 117Z" fill="${a}"/><path d="M160 112 146 116 147 121 161 117Z" fill="${a}"/>` +
+          `<path d="M80 170h40l2 60h-14l-8-50-8 50H78Z" fill="${b}" stroke="${stroke}"/>` +
+          `<path d="M74 40 Q100 52 126 40 L136 74 140 176 H60 L64 74Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M86 42 Q100 70 114 42" fill="none" stroke="${a}" stroke-width="3"/>` +
+          `<path d="M60 164h80v12H60Z" fill="${a}" opacity=".85"/><path d="M80 90h40M84 100h32" stroke="${a}" stroke-width="2" stroke-dasharray="3 3"/>` +
+          `<path d="M126 40 Q150 80 120 140 Q100 190 136 232 L150 226 Q120 186 140 140 Q164 84 136 40Z" fill="${a}" opacity=".45"/>`;
+      } else if (d.kind === 'frock') {
+        body = `<path d="M80 40 62 50 46 132 60 136 70 76Z" fill="${m}" stroke="${stroke}"/><path d="M120 40 138 50 154 132 140 136 130 76Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M80 40 Q100 52 120 40 L126 86 Q150 150 170 214 Q100 230 30 214 Q50 150 74 86Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M30 214 Q100 230 170 214 L168 204 Q100 220 32 204Z" fill="${a}"/>` +
+          `<path d="M74 86 Q100 94 126 86" fill="none" stroke="${a}" stroke-width="3"/>` +
+          `<path d="M80 40 112 86M120 40 96 70" stroke="${a}" stroke-width="2"/>` +
+          `<path d="M100 94 Q96 150 84 214M100 94 Q106 150 118 216M100 94 Q80 150 58 210M100 94 Q122 150 142 212" stroke="${sh}" stroke-width="2" fill="none"/>` +
+          `<path d="M120 40 Q160 70 150 130 Q142 180 168 230" fill="none" stroke="${a}" stroke-width="10" opacity=".35" stroke-linecap="round"/>`;
+      } else if (d.kind === 'gharara') {
+        body = `<path d="M80 40 62 50 50 112 64 116 72 76Z" fill="${m}" stroke="${stroke}"/><path d="M120 40 138 50 150 112 136 116 128 76Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M76 118h48l40 108H112l-12-70-12 70H36Z" fill="${b}" stroke="${stroke}"/>` +
+          `<path d="M52 174h38l-4 14H48ZM110 174h38l4 14h-38Z" fill="${a}"/><path d="M36 226h52l2-8H40ZM112 226h52l-4-8h-48Z" fill="${a}"/>` +
+          `<path d="M80 40 Q100 52 120 40 L128 80 132 128 H68 L72 80Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M68 120h64v8H68Z" fill="${a}"/><path d="M88 44 Q100 64 112 44" fill="none" stroke="${a}" stroke-width="3"/>` +
+          `<path d="M120 40 Q170 70 156 130 Q146 180 176 232" fill="none" stroke="${a}" stroke-width="12" opacity=".35" stroke-linecap="round"/>`;
+      } else if (d.kind === 'abaya') {
+        body = `<path d="M76 38 50 50 26 150 52 158 66 84Z" fill="${m}" stroke="${stroke}"/><path d="M124 38 150 50 174 150 148 158 134 84Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M26 150 52 158 50 166 24 158ZM174 150 148 158 150 166 176 158Z" fill="${a}"/>` +
+          `<path d="M76 38 Q100 50 124 38 L134 84 150 230 H50 L66 84Z" fill="${m}" stroke="${stroke}"/>` +
+          `<path d="M100 48v182" stroke="${a}" stroke-width="2.5"/><path d="M84 42 Q100 60 116 42" fill="none" stroke="${a}" stroke-width="2.5"/>` +
+          `<path d="M66 90 Q74 160 60 228" stroke="rgba(255,255,255,.08)" stroke-width="8" fill="none"/>`;
+      } else if (d.kind === 'kidsvest' || d.kind === 'kidsfrock') {
+        const inner = d.kind === 'kidsvest'
+          ? ks5GarmentSvg({ ...d, kind: 'waistcoat' }).replace(/^<svg[^>]*>|<\/svg>$/g, '')
+          : ks5GarmentSvg({ ...d, kind: 'frock' }).replace(/^<svg[^>]*>|<\/svg>$/g, '');
+        return `<svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg"><g transform="translate(30 38) scale(.7)">${inner}</g><circle cx="168" cy="38" r="15" fill="${a}" opacity=".9"/><text x="168" y="43" text-anchor="middle" font-size="12" font-weight="800" fill="#fff" font-family="Inter,sans-serif">Kids</text></svg>`;
+      }
+      return `<svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">${hanger}${body}</svg>`;
+    }
+
+    // ---------------------------------------------------------------------------
+    // Offers engine
+    // ---------------------------------------------------------------------------
+    const KS5_OFFERS = [
+      { code: 'WINTER15', title: 'Winter wedding season', value: '15% OFF', sub: 'Up to PKR 500 off on orders above PKR 2,000. Sherwani, waistcoat and party wear.', type: 'pct', amt: 15, max: 500, min: 2000, color: 'rose', until: '2027-01-31' },
+      { code: 'WELCOME300', title: 'First order', value: 'PKR 300 OFF', sub: 'Your first stitching order above PKR 1,500. Free doorstep pickup.', type: 'flat', amt: 300, min: 1500, firstOnly: true, color: 'green', until: '2027-12-31' },
+      { code: 'EIDEARLY', title: 'Eid ul Fitr 2027 early booking', value: '12% OFF', sub: 'Book early and skip the Chaand Raat rush. Up to PKR 600 off.', type: 'pct', amt: 12, max: 600, min: 1500, color: 'gold', until: '2027-03-01' },
+      { code: 'BRIDAL1000', title: 'Bridal & party wear', value: 'PKR 1,000 OFF', sub: 'On bridal, mehndi and party wear orders above PKR 4,000.', type: 'flat', amt: 1000, min: 4000, color: 'indigo', until: '2027-06-30', srv: ["Women's Stitching"] },
+      { code: 'FRIEND200', title: 'Invited by a friend', value: 'PKR 200 OFF', sub: 'For new customers who join with a friend’s referral link.', type: 'flat', amt: 200, min: 1000, refOnly: true, color: 'teal', until: '2027-12-31' },
+      { code: 'MULTAN20', title: 'Multan launch', value: 'PKR 300 OFF', sub: 'Free rider pickup plus PKR 300 off for Multan customers.', type: 'flat', amt: 300, min: 1500, color: 'slate', until: '2027-12-31' },
+      { code: 'KAPRA10', title: 'App special', value: 'PKR 200 OFF', sub: 'Extra savings on any order above PKR 1,000.', type: 'flat', amt: 200, min: 1000, color: 'green', until: '2027-12-31' }
+    ];
+
+    function ks5Schema() {
+      if (!db.growth) db.growth = {};
+      const g = db.growth;
+      if (typeof g.wallet !== 'number') g.wallet = 0;
+      g.ledger = g.ledger || [];
+      g.referrals = g.referrals || [];
+      g.offerUses = g.offerUses || {};
+      g.featured = g.featured || {};
+      g.boostRequests = g.boostRequests || [];
+      if (!g.refCode && db.currentUser) {
+        const first = String(db.currentUser.name || 'KAPRA').split(' ')[0].replace(/[^A-Za-z]/g, '').toUpperCase().slice(0, 6) || 'KAPRA';
+        const digits = String(db.currentUser.phone || '').replace(/\D/g, '').slice(-3) || String(Math.floor(100 + Math.random() * 900));
+        g.refCode = first + digits;
+      }
+      if (!appState.ks5) appState.ks5 = { cat: 'All', q: '', code: null, auto: true, useWallet: false, hubTab: 'darzi', hubTailor: (db.tailors[0] || {}).id };
+      return g;
+    }
+
+    function ks5MyOrders() {
+      const phone = db.currentUser && db.currentUser.phone;
+      return db.orders.filter(o => o.customerPhone === phone);
+    }
+
+    function ks5CheckOffer(offer, amount, srvTitle) {
+      if (!offer) return { ok: false, disc: 0, why: 'Code not found' };
+      const g = ks5Schema();
+      const today = new Date().toISOString().slice(0, 10);
+      if (offer.until && today > offer.until) return { ok: false, disc: 0, why: 'This offer has ended' };
+      if (offer.firstOnly && ks5MyOrders().length > 0) return { ok: false, disc: 0, why: 'Only for your first order' };
+      if (offer.refOnly && !g.referredBy) return { ok: false, disc: 0, why: 'Join with a friend’s link to unlock' };
+      if (srvTitle && offer.srv && !offer.srv.includes(srvTitle)) return { ok: false, disc: 0, why: `Only for ${offer.srv.join(', ')}` };
+      if (amount < (offer.min || 0)) return { ok: false, disc: 0, why: `Add ${ks5Pkr(offer.min - amount)} more to use this` };
+      let disc = offer.type === 'pct' ? Math.round(amount * offer.amt / 100) : offer.amt;
+      if (offer.max) disc = Math.min(disc, offer.max);
+      return { ok: true, disc, why: '' };
+    }
+
+    function ks5BestOffer(amount, srvTitle) {
+      let best = null;
+      KS5_OFFERS.forEach(o => {
+        const r = ks5CheckOffer(o, amount, srvTitle);
+        if (r.ok && (!best || r.disc > best.disc)) best = { offer: o, disc: r.disc };
+      });
+      return best;
+    }
+
+    // Works out the discount for the current checkout and writes it into the
+    // fields the original booking flow already uses (studio.promoCode/promoDiscount).
+    function ks5PrepareCheckout(baseAmt) {
+      const g = ks5Schema();
+      const s = appState.ks5;
+      let chosen = null;
+      if (s.code) {
+        const o = KS5_OFFERS.find(x => x.code === s.code);
+        const r = ks5CheckOffer(o, baseAmt, appState.selectedServiceCat);
+        if (r.ok) chosen = { offer: o, disc: r.disc };
+      }
+      if (!chosen && s.auto && !s.code) chosen = ks5BestOffer(baseAmt, appState.selectedServiceCat);
+      const offerDisc = chosen ? chosen.disc : 0;
+      const walletUse = s.useWallet ? Math.max(0, Math.min(g.wallet, baseAmt - offerDisc - 500)) : 0;
+      appState.studio.promoCode = chosen ? chosen.offer.code : '';
+      appState.studio.promoDiscount = offerDisc + walletUse;
+      return { chosen, offerDisc, walletUse };
+    }
+
+    function ks5ApplyCode(raw) {
+      ks5Schema();
+      const code = String(raw || '').trim().toUpperCase();
+      const o = KS5_OFFERS.find(x => x.code === code);
+      if (!code) return;
+      if (!o) { showToast('Code not found', 'Check the spelling or pick an offer from the Offers page.', 'warning'); return; }
+      appState.ks5.code = code;
+      appState.ks5.auto = false;
+      showToast('Offer selected', `${code} will be applied at checkout if your order qualifies.`, 'success');
+      renderApp();
+    }
+
+    function ks5Copy(text, label) {
+      const done = () => showToast('Copied', `${label || text} copied.`, 'success');
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done).catch(() => { ks5CopyFallback(text); done(); }); return; }
+      } catch (e) {}
+      ks5CopyFallback(text); done();
+    }
+    function ks5CopyFallback(text) {
+      try { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); } catch (e) {}
+    }
+    function ks5WhatsAppShare(text) {
+      const url = 'https://wa.me/?text=' + encodeURIComponent(text);
+      try { window.open(url, '_blank'); } catch (e) { window.location.href = url; }
+    }
+    function ks5RefLink() { return `${KS5_SITE}/?ref=${encodeURIComponent(ks5Schema().refCode)}`; }
+    function ks5ShareReferral() {
+      const g = ks5Schema();
+      ks5WhatsAppShare(`Salam! Get your clothes stitched by verified darzis with free doorstep pickup on Kapra Silai. Use my link and get PKR 200 off your first order: ${ks5RefLink()} (code ${g.refCode})`);
+      syncBackendEvent('POST', '/api/v1/referrals/share', { refCode: g.refCode, channel: 'whatsapp' });
+    }
+
+    // ---------------------------------------------------------------------------
+    // Tailor ranking: featured (boosted) first, then rating and completed orders
+    // ---------------------------------------------------------------------------
+    function ks5IsFeatured(tailorId) {
+      const f = ks5Schema().featured[tailorId];
+      return Boolean(f && f.until && new Date(f.until) > new Date());
+    }
+    function ks5RankedTailors() {
+      return db.tailors.slice().sort((x, y) => {
+        const sx = (ks5IsFeatured(x.id) ? 1e6 : 0) + (x.rating || 0) * 1000 + Math.min(x.completedOrders || 0, 2000) / 10;
+        const sy = (ks5IsFeatured(y.id) ? 1e6 : 0) + (y.rating || 0) * 1000 + Math.min(y.completedOrders || 0, 2000) / 10;
+        return sy - sx;
+      });
+    }
+
+    // ---------------------------------------------------------------------------
+    // Shared pieces
+    // ---------------------------------------------------------------------------
+    function ks5AppHeader() {
+      const unread = (db.notifications || []).filter(x => x.unread).length;
+      return `
+        <header class="ks5-apphead"><div class="ks5-wrap ks5-apphead-in">
+          <button class="ks5-iconbtn" onclick="openNavigationDrawerModal()" aria-label="Menu">${ks5Icon('menu')}</button>
+          <div class="ks5-logo"><span class="ks5-logo-mark">${ks5Icon('scissors')}</span><span>KapraSilai<small>Your fabric, our craft</small></span></div>
+          <span class="ks5-spacer"></span>
+          <button class="ks5-chip-city" onclick="goToScreen(18)">${ks5Icon('pin', 'ks5-ico-sm')}${escapeHtml(db.currentUser.city || 'Multan')}</button>
+          <button class="ks5-iconbtn" onclick="goToScreen(17)" aria-label="Notifications">${ks5Icon('bell')}${unread ? `<span class="ks5-dot">${unread}</span>` : ''}</button>
+        </div></header>`;
+    }
+
+    function ks5PageHead(title, backScreen) {
+      return `<div class="ks5-pagehead"><div class="ks5-wrap in">
+        <button class="ks5-iconbtn" onclick="goToScreen(${backScreen})" aria-label="Back">${ks5Icon('back')}</button>
+        <h1>${escapeHtml(title)}</h1>
+      </div></div>`;
+    }
+
+    function ks5OfferCard(o, opts = {}) {
+      const r = opts.amount != null ? ks5CheckOffer(o, opts.amount) : null;
+      const until = o.until ? new Date(o.until + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+      return `
+        <div class="ks5-offer ks5-of-${o.color}">
+          <span class="t">${escapeHtml(o.title)}</span>
+          <span class="v">${escapeHtml(o.value)}</span>
+          <span class="s">${escapeHtml(o.sub)}</span>
+          <div class="row">
+            <button class="ks5-code" onclick="event.stopPropagation(); ks5Copy('${o.code}', 'Code ${o.code}')">${ks5Icon('copy', 'ks5-ico-sm')}${o.code}</button>
+            ${opts.apply ? `<button class="ks5-btn ks5-btn-sm" style="background:#fff;color:#0f1d17" onclick="ks5ApplyCode('${o.code}'); goToScreen(4)">Use now</button>` : `<span class="exp">${until ? 'Till ' + until : ''}</span>`}
+          </div>
+          ${r && !r.ok ? `<span class="exp" style="position:relative;z-index:1">${escapeHtml(r.why)}</span>` : ''}
+        </div>`;
+    }
+
+    function ks5DesignCard(d) {
+      return `
+        <div class="ks5-design" onclick="ks5OpenDesign('${d.id}')">
+          <div class="art" style="background:${d.c[3]}">
+            <span class="tag ${d.tag}">${escapeHtml(d.tagText)}</span>
+            ${ks5GarmentSvg(d)}
+          </div>
+          <div class="body">
+            <span class="nm">${escapeHtml(d.name)}</span>
+            <span class="meta">${escapeHtml(d.cat)} • ${escapeHtml(d.occasion)} • ${d.days} days</span>
+            <div class="pr"><b>${ks5Pkr(d.price)}</b><span>stitching from</span></div>
+          </div>
+        </div>`;
+    }
+
+    function ks5TailorCard(t) {
+      const feat = ks5IsFeatured(t.id);
+      return `
+        <div class="ks5-tailor" onclick="appState.studio.tailorId='${t.id}'; goToScreen(6);">
+          ${t.avatarImg ? `<img src="${t.avatarImg}" alt="">` : `<div class="av">${escapeHtml(t.initials || (t.name || '?').slice(0, 2))}</div>`}
+          <div style="min-width:0;flex:1">
+            <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:3px">
+              ${feat ? `<span class="ks5-badge ks5-badge-feat">${ks5Icon('crown', 'ks5-ico-sm')}Featured</span>` : ''}
+              ${t.verified ? `<span class="ks5-badge ks5-badge-ver">${ks5Icon('shield', 'ks5-ico-sm')}Verified</span>` : ''}
+              ${t.womenEmpowerment ? `<span class="ks5-badge ks5-badge-wom">Female darzi</span>` : ''}
+            </div>
+            <div class="nm">${escapeHtml(t.name)}</div>
+            <div class="meta"><span class="ks5-star">★ ${t.rating}</span> (${t.reviewsCount}) • ${escapeHtml(t.area || t.city)}</div>
+            <div class="meta"><b class="ks5-green">${ks5Pkr(t.basePrice)}+</b> • ${escapeHtml(t.specialty || '')}</div>
+          </div>
+        </div>`;
+    }
+
+    function ks5Footer() {
+      return `
+        <footer class="ks5-foot"><div class="ks5-wrap">
+          <div class="cols">
+            <div>
+              <div class="ks5-logo" style="color:#fff"><span class="ks5-logo-mark">${ks5Icon('scissors')}</span><span>KapraSilai<small style="color:#86ad9e">kaprasilai.pk</small></span></div>
+              <p style="margin:10px 0 0;max-width:320px;line-height:1.6">Book verified darzis online. Free doorstep pickup and delivery in Multan, Rawalpindi and Lahore. Same app on Android and web.</p>
+            </div>
+            <div><h4>Shop</h4><button onclick="goToScreen(19)">Latest designs</button><button onclick="goToScreen(20)">Offers</button><button onclick="goToScreen(5)">Tailors</button><button onclick="goToScreen(11)">Track order</button></div>
+            <div><h4>Earn</h4><button onclick="goToScreen(21)">Refer &amp; earn</button><button onclick="goToScreen(22)">For darzis</button><button onclick="openMobileInstallModal()">Get the app</button></div>
+            <div><h4>Help</h4><a href="tel:03331531521">0333 1531521</a><button onclick="triggerWhatsAppChat('KapraSilai Helpline', '03331531521')">WhatsApp support</button></div>
+          </div>
+          <div class="copy">© ${new Date().getFullYear()} Kapra Silai. Your fabric, our craft.</div>
+        </div></footer>`;
+    }
+
+    // ---------------------------------------------------------------------------
+    // SCREEN 3 — new home (same markup for app and website, responsive)
+    // ---------------------------------------------------------------------------
+    function ks5RenderHome() {
+      const g = ks5Schema();
+      const imgs = (typeof SERVICE_CATALOG !== 'undefined') ? SERVICE_CATALOG.map(s => s.img) : [];
+      const latest = KS5_DESIGNS.filter(d => d.tag !== 'eid').slice(0, 8);
+      const tailors = ks5RankedTailors().slice(0, 6);
+      const offers = KS5_OFFERS.filter(o => ks5CheckOffer(o, 99999).ok || o.firstOnly || o.refOnly).slice(0, 4);
+      const cats = [
+        { k: 'Men', img: imgs[0] }, { k: 'Women', img: imgs[1] }, { k: 'Kids', img: imgs[2] },
+        { k: 'Bridal', d: KS5_DESIGNS.find(d => d.id === 'B-01') }, { k: 'Wedding', d: KS5_DESIGNS.find(d => d.id === 'M-04') }, { k: 'Eid', d: KS5_DESIGNS.find(d => d.id === 'M-02') }
+      ];
+      return `
+        <div class="ks5 ks5-home">
+          ${ks5AppHeader()}
+          <div class="ks5-wrap">
+            <div class="ks5-sec" style="margin-top:14px">
+              <label class="ks5-search">${ks5Icon('search')}<input id="ks5SearchHome" type="search" placeholder="Search designs: waistcoat, gharara, kurta…" onkeydown="if(event.key==='Enter'){appState.ks5.q=this.value; appState.ks5.cat='All'; goToScreen(19);}"></label>
+            </div>
+
+            <section class="ks5-hero ks5-sec">
+              <div style="position:relative;z-index:1">
+                <span class="ks5-pill ks5-pill-gold">${ks5Icon('spark', 'ks5-ico-sm')} Winter wedding season • up to 15% off</span>
+                <h1>Perfect fit, stitched by verified darzis. <em>Picked up from your door.</em></h1>
+                <p>Choose a latest design, book a trusted tailor, and our rider collects your fabric. Ready in 3 to 7 days.</p>
+                <div class="ks5-hero-cta">
+                  <button class="ks5-btn ks5-btn-gold" onclick="goToScreen(4)">${ks5Icon('scissors')} Book stitching</button>
+                  <button class="ks5-btn ks5-btn-ghost" onclick="goToScreen(19)">Latest designs ${ks5Icon('chev', 'ks5-ico-sm')}</button>
+                </div>
+                <div class="ks5-trust"><span><b>★ 4.9</b> avg rating</span><span><b>5,000+</b> suits stitched</span><span><b>Free</b> pickup &amp; delivery</span></div>
+              </div>
+              <div class="ks5-hero-art">
+                ${imgs[0] ? `<img src="${imgs[0]}" alt="Men's shalwar kameez with waistcoat">` : ''}
+                ${imgs[1] ? `<img src="${imgs[1]}" alt="Women's embroidered suit">` : ''}
+                <div class="ks5-hero-badge">${ks5Icon('truck')}<span>Rider pickup <b>today</b></span></div>
+              </div>
+            </section>
+
+            <section class="ks5-sec">
+              <div class="ks5-sec-h"><div><h2>Offers for you</h2><p>Best offer is applied automatically at checkout</p></div><button class="ks5-link" onclick="goToScreen(20)">All offers →</button></div>
+              <div class="ks5-scroll">${offers.map(o => ks5OfferCard(o)).join('')}</div>
+            </section>
+
+            <section class="ks5-sec">
+              <div class="ks5-sec-h"><h2>Shop by category</h2></div>
+              <div class="ks5-cats">
+                ${cats.map(c => `
+                  <button class="ks5-cat" onclick="appState.ks5.cat='${c.k}'; appState.ks5.q=''; goToScreen(19);">
+                    <span class="ic" style="background:${c.d ? c.d.c[3] : '#eef3ee'}">${c.img ? `<img src="${c.img}" alt="">` : ks5GarmentSvg(c.d)}</span>${c.k}
+                  </button>`).join('')}
+              </div>
+            </section>
+
+            <section class="ks5-sec">
+              <div class="ks5-sec-h"><div><h2>Latest designs 2026</h2><p>Tap a design to book it with any tailor</p></div><button class="ks5-link" onclick="appState.ks5.cat='All'; goToScreen(19)">See all ${KS5_DESIGNS.length} →</button></div>
+              <div class="ks5-grid">${latest.map(ks5DesignCard).join('')}</div>
+            </section>
+
+            <section class="ks5-sec ks5-refer">
+              <div>
+                <h3>${ks5Icon('gift')} Invite friends, earn ${ks5Pkr(KS5_REF_REWARD)} each</h3>
+                <p>Your friend gets PKR 200 off their first order. You get ${ks5Pkr(KS5_REF_REWARD)} in your Kapra wallet when they book.${g.wallet ? ` Wallet: <b>${ks5Pkr(g.wallet)}</b>` : ''}</p>
+              </div>
+              <div class="acts">
+                <span class="ks5-refcode">${escapeHtml(g.refCode)}</span>
+                <button class="ks5-btn ks5-btn-wa ks5-btn-sm" onclick="ks5ShareReferral()">${ks5Icon('chat', 'ks5-ico-sm')} Share on WhatsApp</button>
+                <button class="ks5-btn ks5-btn-line ks5-btn-sm" onclick="goToScreen(21)">My earnings</button>
+              </div>
+            </section>
+
+            <section class="ks5-sec">
+              <div class="ks5-sec-h"><div><h2>Top rated darzis</h2><p>Ranked by rating and completed orders</p></div><button class="ks5-link" onclick="goToScreen(5)">All tailors →</button></div>
+              <div class="ks5-tailors">${tailors.map(ks5TailorCard).join('')}</div>
+            </section>
+
+            <section class="ks5-sec">
+              <div class="ks5-sec-h"><h2>How it works</h2></div>
+              <div class="ks5-steps">
+                <div class="ks5-step"><span class="n">1</span><b>Pick a design</b><span>Browse latest styles or describe your own.</span></div>
+                <div class="ks5-step"><span class="n">2</span><b>Choose a darzi</b><span>Verified tailors with real reviews and prices.</span></div>
+                <div class="ks5-step"><span class="n">3</span><b>Free pickup</b><span>Our rider collects your fabric and naap.</span></div>
+                <div class="ks5-step"><span class="n">4</span><b>Delivered in 3–7 days</b><span>Pressed, packed, 7-day free alteration.</span></div>
+              </div>
+            </section>
+
+            <section class="ks5-sec ks5-partner">
+              <div>
+                <h3>${ks5Icon('store')} Are you a darzi? Grow your shop with Kapra Silai</h3>
+                <p>Get orders from your city, see your earnings after commission, and boost your shop to the top of the list.</p>
+              </div>
+              <button class="ks5-btn ks5-btn-gold" onclick="goToScreen(22)">Open partner hub</button>
+            </section>
+          </div>
+          ${ks5Footer()}
+        </div>`;
+    }
+
+    // ---------------------------------------------------------------------------
+    // SCREEN 19 — latest designs catalog
+    // ---------------------------------------------------------------------------
+    function ks5RenderDesigns() {
+      const s = appState.ks5;
+      const filters = ['All', 'Men', 'Women', 'Bridal', 'Kids', 'Wedding', 'Eid', 'Office', 'Party'];
+      const q = (s.q || '').trim().toLowerCase();
+      const list = KS5_DESIGNS.filter(d =>
+        (s.cat === 'All' || d.cat === s.cat || d.occasion === s.cat || (s.cat === 'Eid' && d.tag === 'eid')) &&
+        (!q || (d.name + ' ' + d.cat + ' ' + d.occasion + ' ' + d.sub).toLowerCase().includes(q))
+      );
+      return `
+        <div class="ks5">
+          ${ks5PageHead('Latest designs', 3)}
+          <div class="ks5-wrap">
+            <div class="ks5-sec" style="margin-top:14px">
+              <label class="ks5-search">${ks5Icon('search')}<input type="search" value="${escapeHtml(s.q || '')}" placeholder="Search designs…" onkeydown="if(event.key==='Enter'){appState.ks5.q=this.value; renderApp();}" onsearch="appState.ks5.q=this.value; renderApp();"></label>
+            </div>
+            <div class="ks5-chips" style="margin-top:12px">
+              ${filters.map(f => `<button class="ks5-chip ${s.cat === f ? 'on' : ''}" onclick="appState.ks5.cat='${f}'; renderApp();">${f}</button>`).join('')}
+            </div>
+            <p class="ks5-muted" style="font-size:12px;margin:10px 0">${list.length} design${list.length === 1 ? '' : 's'}${q ? ` for “${escapeHtml(s.q)}”` : ''}. Prices are stitching charges; fabric is yours.</p>
+            ${list.length ? `<div class="ks5-grid ks5-grid-5">${list.map(ks5DesignCard).join('')}</div>` :
+              `<div class="ks5-card ks5-empty">No design matches. Try another word, or <button class="ks5-link" onclick="appState.ks5.q=''; appState.ks5.cat='All'; renderApp();">show all</button>.</div>`}
+            <div class="ks5-card ks5-sec" style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+              <div><b>Have your own design?</b><div class="ks5-muted" style="font-size:12.5px;margin-top:2px">Send a photo to your darzi on WhatsApp after booking, or design it in the 3D studio.</div></div>
+              <button class="ks5-btn ks5-btn-line ks5-btn-sm" onclick="navigateCustomerTab('studio')">Open 3D studio</button>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function ks5OpenDesign(id) {
+      const d = KS5_DESIGNS.find(x => x.id === id);
+      const overlay = document.getElementById('appModalOverlay');
+      const content = document.getElementById('appModalContent');
+      if (!d || !overlay || !content) return;
+      const best = ks5BestOffer(d.price, d.srv);
+      content.innerHTML = `
+        <div class="ks5-modal">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="ks5-badge ks5-badge-ver">${escapeHtml(d.cat)} • ${escapeHtml(d.occasion)}</span>
+            <button class="ks5-iconbtn" style="width:34px;height:34px" onclick="closeAppModal()" aria-label="Close">${ks5Icon('x')}</button>
+          </div>
+          <div class="art" style="background:${d.c[3]}">${ks5GarmentSvg(d)}</div>
+          <div>
+            <h3>${escapeHtml(d.name)}</h3>
+            <div style="display:flex;gap:10px;align-items:baseline;margin-top:4px">
+              <b style="font-size:20px;color:var(--ks-g700)">${ks5Pkr(d.price)}</b><span class="ks5-muted" style="font-size:12px">stitching from • ready in ${d.days} days</span>
+            </div>
+            ${best ? `<div style="margin-top:6px;font-size:12.5px;color:#8a5a00;font-weight:700">${ks5Icon('tag', 'ks5-ico-sm')} ${best.offer.code} saves you ${ks5Pkr(best.disc)} on this</div>` : ''}
+          </div>
+          <ul>${d.feats.map(f => `<li>${escapeHtml(f)}</li>`).join('')}<li>Free doorstep fabric pickup and delivery</li></ul>
+          <div style="display:grid;grid-template-columns:1fr auto;gap:8px">
+            <button class="ks5-btn ks5-btn-pri" onclick="ks5BookDesign('${d.id}')">${ks5Icon('scissors')} Book this design</button>
+            <button class="ks5-btn ks5-btn-wa" onclick="ks5ShareDesign('${d.id}')" aria-label="Share on WhatsApp">${ks5Icon('share')}</button>
+          </div>
+        </div>`;
+      overlay.classList.remove('hidden');
+      overlay.classList.add('flex');
+    }
+
+    function ks5BookDesign(id) {
+      const d = KS5_DESIGNS.find(x => x.id === id);
+      if (!d) return;
+      closeAppModal();
+      appState.ks5.designId = d.id;
+      appState.studio.specialInstructions = `Design: ${d.name} (${d.id})`;
+      syncBackendEvent('POST', '/api/v1/analytics/design-click', { designId: d.id });
+      selectServiceAndContinue(d.srv, d.sub, d.add);
+      showToast('Design selected', `${d.name}. Now choose your darzi.`, 'success');
+    }
+
+    function ks5ShareDesign(id) {
+      const d = KS5_DESIGNS.find(x => x.id === id);
+      if (!d) return;
+      const g = ks5Schema();
+      ks5WhatsAppShare(`Look at this design on Kapra Silai: ${d.name}, stitching from ${ks5Pkr(d.price)} with free doorstep pickup. ${KS5_SITE}/?design=${d.id}&ref=${encodeURIComponent(g.refCode)}`);
+    }
+
+    // ---------------------------------------------------------------------------
+    // SCREEN 20 — offers
+    // ---------------------------------------------------------------------------
+    function ks5RenderOffers() {
+      const g = ks5Schema();
+      return `
+        <div class="ks5">
+          ${ks5PageHead('Offers & promo codes', 3)}
+          <div class="ks5-wrap">
+            <div class="ks5-card ks5-sec" style="margin-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+              <div style="flex:1;min-width:200px"><b>Have a code?</b><div class="ks5-muted" style="font-size:12.5px">Or skip it: we apply your best offer automatically at checkout.</div></div>
+              <div style="display:flex;gap:6px;flex:1;min-width:220px">
+                <input id="ks5CodeInput" type="text" placeholder="Enter code" style="flex:1;min-width:0;height:42px;border-radius:12px;border:1.5px solid var(--ks-line);padding:0 12px;text-transform:uppercase">
+                <button class="ks5-btn ks5-btn-pri ks5-btn-sm" onclick="ks5ApplyCode(document.getElementById('ks5CodeInput').value)">Apply</button>
+              </div>
+            </div>
+            ${appState.ks5.code ? `<p style="font-size:12.5px;margin:10px 2px" class="ks5-green"><b>${escapeHtml(appState.ks5.code)}</b> is selected for your next order. <button class="ks5-link" onclick="appState.ks5.code=null; appState.ks5.auto=true; renderApp();">Use best offer instead</button></p>` : ''}
+            <div class="ks5-sec ks5-grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">
+              ${KS5_OFFERS.map(o => {
+                const r = ks5CheckOffer(o, 99999);
+                return `<div style="display:flex">${ks5OfferCard(o, { apply: r.ok }).replace('class="ks5-offer', 'style="width:100%" class="ks5-offer')}</div>`;
+              }).join('')}
+            </div>
+            <div class="ks5-card ks5-sec">
+              <b>Earn more savings</b>
+              <div class="ks5-row"><span>${ks5Icon('gift', 'ks5-ico-sm')} Refer a friend</span><b class="ks5-green">+${ks5Pkr(KS5_REF_REWARD)} wallet</b></div>
+              <div class="ks5-row"><span>${ks5Icon('star', 'ks5-ico-sm')} Review a delivered order</span><b class="ks5-green">+${ks5Pkr(KS5_REVIEW_REWARD)} wallet</b></div>
+              <div class="ks5-row"><span>${ks5Icon('wallet', 'ks5-ico-sm')} Your wallet balance</span><b>${ks5Pkr(g.wallet)}</b></div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    // ---------------------------------------------------------------------------
+    // SCREEN 21 — refer & earn / wallet
+    // ---------------------------------------------------------------------------
+    function ks5RenderRefer() {
+      const g = ks5Schema();
+      const friends = g.referrals.filter(r => r.status === 'ordered').length;
+      const tiers = [{ n: 'Bronze', at: 0, reward: 200 }, { n: 'Silver', at: 3, reward: 250 }, { n: 'Gold', at: 10, reward: 300 }];
+      const cur = tiers.slice().reverse().find(t => friends >= t.at);
+      const next = tiers.find(t => t.at > friends);
+      const pct = next ? Math.round(((friends - cur.at) / (next.at - cur.at)) * 100) : 100;
+      return `
+        <div class="ks5">
+          ${ks5PageHead('Refer & earn', 3)}
+          <div class="ks5-wrap">
+            <div class="ks5-sec" style="margin-top:14px;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+              <div class="ks5-wallet">
+                <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:12.5px;color:#cdebdf;font-weight:700">${ks5Icon('wallet', 'ks5-ico-sm')} Kapra wallet</span><span class="ks5-pill ks5-pill-glass">${cur.n} member</span></div>
+                <div class="bal">${ks5Pkr(g.wallet)}</div>
+                <div style="font-size:12px;color:#cdebdf">Use it at checkout on your next order.</div>
+                <div class="ks5-tier"><i style="width:${pct}%"></i></div>
+                <div style="font-size:11.5px;color:#cdebdf;margin-top:6px">${next ? `${next.at - friends} more friend${next.at - friends === 1 ? '' : 's'} to ${next.n}: ${ks5Pkr(next.reward)} per friend` : 'Top tier reached: ' + ks5Pkr(cur.reward) + ' per friend'}</div>
+              </div>
+              <div class="ks5-refer" style="grid-template-columns:1fr">
+                <div><h3>Your code: ${escapeHtml(g.refCode)}</h3><p>Friends get PKR 200 off their first order. You earn ${ks5Pkr(cur.reward)} when they book.</p></div>
+                <div class="acts">
+                  <button class="ks5-btn ks5-btn-wa ks5-btn-sm" onclick="ks5ShareReferral()">${ks5Icon('chat', 'ks5-ico-sm')} WhatsApp</button>
+                  <button class="ks5-btn ks5-btn-line ks5-btn-sm" onclick="ks5Copy(ks5RefLink(), 'Invite link')">${ks5Icon('copy', 'ks5-ico-sm')} Copy link</button>
+                </div>
+              </div>
+            </div>
+            <div class="ks5-stats ks5-sec">
+              <div class="ks5-stat"><div class="l">Friends invited</div><div class="v">${g.referrals.length}</div></div>
+              <div class="ks5-stat"><div class="l">Friends who ordered</div><div class="v">${friends}</div></div>
+              <div class="ks5-stat"><div class="l">Total earned</div><div class="v">${ks5Pkr(g.ledger.filter(l => l.amt > 0).reduce((s, l) => s + l.amt, 0))}</div></div>
+              <div class="ks5-stat"><div class="l">Wallet used</div><div class="v">${ks5Pkr(-g.ledger.filter(l => l.amt < 0).reduce((s, l) => s + l.amt, 0))}</div></div>
+            </div>
+            <div class="ks5-card ks5-sec">
+              <b>Wallet history</b>
+              ${g.ledger.length ? g.ledger.slice(0, 12).map(l => `<div class="ks5-row"><span>${escapeHtml(l.note)}<br><span class="ks5-muted" style="font-size:11px">${escapeHtml(l.date)}</span></span><b style="color:${l.amt >= 0 ? 'var(--ks-g700)' : '#b42318'}">${l.amt >= 0 ? '+' : '−'}${ks5Pkr(Math.abs(l.amt))}</b></div>`).join('')
+                : `<div class="ks5-empty">No earnings yet. Share your code, or review a delivered order to get ${ks5Pkr(KS5_REVIEW_REWARD)}.</div>`}
+            </div>
+            <div class="ks5-steps ks5-sec">
+              <div class="ks5-step"><span class="n">1</span><b>Share your link</b><span>On WhatsApp, Facebook or family groups.</span></div>
+              <div class="ks5-step"><span class="n">2</span><b>Friend joins</b><span>They get PKR 200 off their first order.</span></div>
+              <div class="ks5-step"><span class="n">3</span><b>They book</b><span>You get wallet credit after their first booking.</span></div>
+              <div class="ks5-step"><span class="n">4</span><b>Level up</b><span>Silver at 3 friends, Gold at 10.</span></div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    // ---------------------------------------------------------------------------
+    // SCREEN 22 — partner hub: darzi earnings + boost, and platform revenue
+    // ---------------------------------------------------------------------------
+    const KS5_BOOSTS = [
+      { id: 'week', name: 'Featured 7 days', price: 999, days: 7, perks: ['Top of the tailor list in your city', 'Featured badge on your profile'] },
+      { id: 'month', name: 'Featured 30 days', price: 2999, days: 30, best: true, perks: ['Everything in 7 days', 'Shown on the home page', 'Priority in design bookings'] },
+      { id: 'pro', name: 'Pro shop 90 days', price: 7999, days: 90, perks: ['Everything in 30 days', 'Shop link with your own offers', 'Monthly growth report'] }
+    ];
+
+    function ks5OrderCommission(o) { return o.platformCommission != null ? o.platformCommission : Math.round((o.totalPrice || 0) * KS5_COMMISSION); }
+
+    function ks5RenderHub() {
+      const g = ks5Schema();
+      const s = appState.ks5;
+      const tab = s.hubTab || 'darzi';
+      let inner = '';
+      if (tab === 'darzi') {
+        const t = db.tailors.find(x => x.id === s.hubTailor) || db.tailors[0];
+        const orders = db.orders.filter(o => o.tailorId === t.id);
+        const gross = orders.reduce((a, o) => a + (o.totalPrice || 0), 0);
+        const comm = orders.reduce((a, o) => a + ks5OrderCommission(o), 0);
+        const active = orders.filter(o => o.statusIndex < 6).length;
+        const feat = g.featured[t.id];
+        const pending = g.boostRequests.find(r => r.tailorId === t.id && r.status === 'pending');
+        inner = `
+          <div class="ks5-card ks5-sec" style="display:grid;gap:8px">
+            <label style="font-size:12px;font-weight:700" class="ks5-muted">Your shop</label>
+            <select class="ks5-select" onchange="appState.ks5.hubTailor=this.value; renderApp();">
+              ${db.tailors.map(x => `<option value="${x.id}" ${x.id === t.id ? 'selected' : ''}>${escapeHtml(x.name)}</option>`).join('')}
+            </select>
+            ${ks5IsFeatured(t.id) ? `<span class="ks5-badge ks5-badge-feat" style="justify-self:start">${ks5Icon('crown', 'ks5-ico-sm')} Featured until ${new Date(feat.until).toLocaleDateString('en-GB')}</span>` : ''}
+          </div>
+          <div class="ks5-stats ks5-sec">
+            <div class="ks5-stat"><div class="l">Orders on Kapra Silai</div><div class="v">${orders.length}</div><div class="d">${active} in progress</div></div>
+            <div class="ks5-stat"><div class="l">Customer paid</div><div class="v">${ks5Pkr(gross)}</div></div>
+            <div class="ks5-stat"><div class="l">Commission (${Math.round(KS5_COMMISSION * 100)}%)</div><div class="v">${ks5Pkr(comm)}</div></div>
+            <div class="ks5-stat"><div class="l">Your earnings</div><div class="v ks5-green">${ks5Pkr(gross - comm)}</div><div class="d">★ ${t.rating} • ${t.reviewsCount} reviews</div></div>
+          </div>
+          <div class="ks5-sec-h ks5-sec"><div><h2>Boost your shop</h2><p>Featured shops appear first in their city and on the home page</p></div></div>
+          ${pending ? `<div class="ks5-card" style="margin-bottom:10px;background:#fffbef;border-color:#f3d98d"><b>${escapeHtml(pending.planName)}</b> request sent. Our team will call you to confirm payment, then it goes live.</div>` : ''}
+          <div class="ks5-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+            ${KS5_BOOSTS.map(b => `
+              <div class="ks5-plan ${b.best ? 'best' : ''}">
+                ${b.best ? '<span class="ks5-badge ks5-badge-feat" style="align-self:flex-start">Most popular</span>' : ''}
+                <b>${b.name}</b><span class="p">${ks5Pkr(b.price)}</span>
+                <ul>${b.perks.map(p => `<li>${p}</li>`).join('')}</ul>
+                <button class="ks5-btn ${b.best ? 'ks5-btn-gold' : 'ks5-btn-line'} ks5-btn-sm" style="margin-top:auto" onclick="ks5RequestBoost('${t.id}', '${b.id}')">Request boost</button>
+              </div>`).join('')}
+          </div>
+          <div class="ks5-card ks5-sec">
+            <b>Get more orders</b>
+            <div class="ks5-row"><span>Share your shop link on WhatsApp status</span><button class="ks5-btn ks5-btn-wa ks5-btn-sm" onclick="ks5ShareShop('${t.id}')">${ks5Icon('share', 'ks5-ico-sm')} Share</button></div>
+            <div class="ks5-row"><span>Add 4+ photos of your best work</span><span class="ks5-badge ${((t.galleryImgs || []).length >= 4) ? 'ks5-badge-ver' : 'ks5-badge-feat'}">${(t.galleryImgs || []).length >= 4 ? 'Done' : 'To do'}</span></div>
+            <div class="ks5-row"><span>Keep rating above 4.8</span><span class="ks5-badge ${t.rating >= 4.8 ? 'ks5-badge-ver' : 'ks5-badge-feat'}">${t.rating >= 4.8 ? 'Done' : 'To do'}</span></div>
+            <div class="ks5-row"><span>Customers earn ${ks5Pkr(KS5_REVIEW_REWARD)} for reviewing you, so more reviews come in automatically</span><span class="ks5-badge ks5-badge-ver">Auto</span></div>
+          </div>`;
+      } else {
+        const all = db.orders;
+        const gmv = all.reduce((a, o) => a + (o.totalPrice || 0), 0);
+        const comm = all.reduce((a, o) => a + ks5OrderCommission(o), 0);
+        const disc = all.reduce((a, o) => a + (o.offerDiscount || 0), 0);
+        const boosts = g.boostRequests.filter(r => r.status === 'approved').reduce((a, r) => a + r.price, 0);
+        const refPaid = g.referrals.filter(r => r.status === 'ordered').length * KS5_REF_REWARD;
+        const byTailor = db.tailors.map(t => ({ t, c: all.filter(o => o.tailorId === t.id).reduce((a, o) => a + ks5OrderCommission(o), 0) }));
+        const maxC = Math.max(1, ...byTailor.map(x => x.c));
+        const offerUses = Object.entries(g.offerUses);
+        inner = `
+          <div class="ks5-stats ks5-sec">
+            <div class="ks5-stat"><div class="l">Order value (GMV)</div><div class="v">${ks5Pkr(gmv)}</div><div class="d">${all.length} orders</div></div>
+            <div class="ks5-stat"><div class="l">Commission earned</div><div class="v ks5-green">${ks5Pkr(comm)}</div></div>
+            <div class="ks5-stat"><div class="l">Boost revenue</div><div class="v ks5-green">${ks5Pkr(boosts)}</div></div>
+            <div class="ks5-stat"><div class="l">Net after offers &amp; referrals</div><div class="v">${ks5Pkr(comm + boosts - disc - refPaid)}</div><div class="d">Offers ${ks5Pkr(disc)} • Referrals ${ks5Pkr(refPaid)}</div></div>
+          </div>
+          <div class="ks5-card ks5-sec">
+            <b>Commission by tailor</b>
+            <div class="ks5-bar">${byTailor.map(x => `<div><span style="font-weight:700;color:var(--ks-ink)">${x.c ? Math.round(x.c / 1000) + 'k' : '0'}</span><i style="height:${Math.max(4, Math.round(x.c / maxC * 80))}px"></i><span>${escapeHtml((x.t.initials || x.t.name.slice(0, 2)))}</span></div>`).join('')}</div>
+          </div>
+          <div class="ks5-card ks5-sec">
+            <b>Boost requests</b>
+            ${g.boostRequests.length ? g.boostRequests.map((r, i) => `
+              <div class="ks5-row"><span>${escapeHtml(r.tailorName)}<br><span class="ks5-muted" style="font-size:11px">${escapeHtml(r.planName)} • ${ks5Pkr(r.price)} • ${escapeHtml(r.date)}</span></span>
+              ${r.status === 'pending' ? `<button class="ks5-btn ks5-btn-pri ks5-btn-sm" onclick="ks5ApproveBoost(${i})">Mark paid &amp; activate</button>` : `<span class="ks5-badge ks5-badge-ver">Active</span>`}</div>`).join('')
+              : '<div class="ks5-empty">No boost requests yet.</div>'}
+          </div>
+          <div class="ks5-card ks5-sec">
+            <b>Offer codes used</b>
+            ${offerUses.length ? offerUses.map(([c, n]) => `<div class="ks5-row"><span>${escapeHtml(c)}</span><b>${n}×</b></div>`).join('') : '<div class="ks5-empty">No codes used yet.</div>'}
+          </div>`;
+      }
+      return `
+        <div class="ks5">
+          ${ks5PageHead('Partner hub', 3)}
+          <div class="ks5-wrap">
+            <div class="ks5-tabs ks5-sec" style="margin-top:14px">
+              <button class="${tab === 'darzi' ? 'on' : ''}" onclick="appState.ks5.hubTab='darzi'; renderApp();">Darzi earnings</button>
+              <button class="${tab === 'platform' ? 'on' : ''}" onclick="appState.ks5.hubTab='platform'; renderApp();">Platform revenue</button>
+            </div>
+            ${inner}
+          </div>
+        </div>`;
+    }
+
+    function ks5RequestBoost(tailorId, planId) {
+      const g = ks5Schema();
+      const t = db.tailors.find(x => x.id === tailorId);
+      const b = KS5_BOOSTS.find(x => x.id === planId);
+      if (!t || !b) return;
+      if (g.boostRequests.some(r => r.tailorId === tailorId && r.status === 'pending')) { showToast('Already requested', 'Your earlier boost request is waiting for payment confirmation.', 'info'); return; }
+      const req = { tailorId, tailorName: t.name, planId, planName: b.name, price: b.price, days: b.days, status: 'pending', date: new Date().toLocaleDateString('en-GB') };
+      g.boostRequests.unshift(req);
+      saveDatabase();
+      syncBackendEvent('POST', `/api/v1/tailors/${tailorId}/boost`, req);
+      showToast('Boost requested', `${b.name} for ${t.name}. We will confirm payment and activate it.`, 'success');
+      renderApp();
+    }
+
+    function ks5ApproveBoost(i) {
+      const g = ks5Schema();
+      const r = g.boostRequests[i];
+      if (!r) return;
+      r.status = 'approved';
+      const base = ks5IsFeatured(r.tailorId) ? new Date(g.featured[r.tailorId].until) : new Date();
+      g.featured[r.tailorId] = { plan: r.planId, until: new Date(base.getTime() + r.days * 86400000).toISOString() };
+      saveDatabase();
+      syncBackendEvent('PATCH', `/api/v1/tailors/${r.tailorId}/boost`, { status: 'approved', until: g.featured[r.tailorId].until });
+      showToast('Boost active', `${r.tailorName} is now featured.`, 'success');
+      renderApp();
+    }
+
+    function ks5ShareShop(tailorId) {
+      const t = db.tailors.find(x => x.id === tailorId);
+      if (!t) return;
+      ks5WhatsAppShare(`Book ${t.name} on Kapra Silai: rated ★ ${t.rating}, free doorstep fabric pickup. ${KS5_SITE}/?tailor=${t.id}`);
+    }
+
+    // ---------------------------------------------------------------------------
+    // Injections into existing screens (checkout, confirmation, account)
+    // ---------------------------------------------------------------------------
+    function ks5CheckoutPanel(baseAmt, res) {
+      const g = ks5Schema();
+      const s = appState.ks5;
+      const tried = s.code && (!res.chosen || res.chosen.offer.code !== s.code) ? ks5CheckOffer(KS5_OFFERS.find(x => x.code === s.code), baseAmt, appState.selectedServiceCat) : null;
+      return `
+        <div class="ks5-co">
+          <div class="hd"><span>${ks5Icon('tag', 'ks5-ico-sm')} Offers &amp; wallet</span><button class="ks5-link" onclick="goToScreen(20)">View offers</button></div>
+          ${res.chosen ? `
+            <div class="applied"><span><b>${res.chosen.offer.code}</b> applied${!s.code ? ' (best offer)' : ''}<br><span class="ks5-muted">${escapeHtml(res.chosen.offer.title)}</span></span>
+              <span style="text-align:right"><b>−${ks5Pkr(res.offerDisc)}</b><br><button class="ks5-link" style="font-size:11px" onclick="appState.ks5.code=null; appState.ks5.auto=false; renderApp();">Remove</button></span></div>`
+            : `<div class="ks5-muted" style="font-size:12px">${tried ? `${escapeHtml(s.code)}: ${escapeHtml(tried.why)}` : 'No offer applied.'} ${!s.auto ? `<button class="ks5-link" onclick="appState.ks5.code=null; appState.ks5.auto=true; renderApp();">Apply best offer</button>` : ''}</div>`}
+          <div class="inrow"><input id="ks5CoCode" type="text" placeholder="Promo code"><button class="ks5-btn ks5-btn-pri ks5-btn-sm" onclick="ks5ApplyCode(document.getElementById('ks5CoCode').value)">Apply</button></div>
+          ${g.wallet > 0 ? `<label class="wal"><span>${ks5Icon('wallet', 'ks5-ico-sm')} Use wallet (${ks5Pkr(g.wallet)})</span><input type="checkbox" ${s.useWallet ? 'checked' : ''} onchange="appState.ks5.useWallet=this.checked; renderApp();"></label>` : ''}
+        </div>`;
+    }
+
+    // ---------------------------------------------------------------------------
+    // Wrap existing functions
+    // ---------------------------------------------------------------------------
+    const ks5OrigRenderScreen = renderMobileAppScreen;
+    renderMobileAppScreen = function (n) {
+      ks5Schema();
+      if (n === 3) return ks5RenderHome();
+      if (n === 19) return ks5RenderDesigns();
+      if (n === 20) return ks5RenderOffers();
+      if (n === 21) return ks5RenderRefer();
+      if (n === 22) return ks5RenderHub();
+      if (n === 5) {
+        // Featured and top-rated tailors first
+        const saved = db.tailors;
+        db.tailors = ks5RankedTailors();
+        try { return ks5OrigRenderScreen(n); } finally { db.tailors = saved; }
+      }
+      if (n === 9) {
+        const tailor = db.tailors.find(t => t.id === appState.studio.tailorId) || db.tailors[0];
+        const baseAmt = appState.selectedSpeedPrice || tailor.basePrice;
+        const res = ks5PrepareCheckout(baseAmt);
+        let html = ks5OrigRenderScreen(n);
+        const summaryAnchor = '<div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5 text-xs">';
+        html = html.replace(summaryAnchor, ks5CheckoutPanel(baseAmt, res) + summaryAnchor);
+        const totalAnchor = '<div class="pt-2 border-t border-slate-200 flex justify-between font-extrabold text-slate-900 text-sm">';
+        const rows = (res.offerDisc ? `<div class="flex justify-between" style="color:#0a6b51;font-weight:700"><span>Offer (${escapeHtml(appState.studio.promoCode)})</span><span>− PKR ${res.offerDisc.toLocaleString()}</span></div>` : '') +
+          (res.walletUse ? `<div class="flex justify-between" style="color:#0a6b51;font-weight:700"><span>Wallet</span><span>− PKR ${res.walletUse.toLocaleString()}</span></div>` : '');
+        return html.replace(totalAnchor, rows + totalAnchor);
+      }
+      if (n === 10) {
+        const g = ks5Schema();
+        const share = `<div class="ks5-share"><b>${ks5Icon('gift', 'ks5-ico-sm')} Share and earn ${ks5Pkr(KS5_REF_REWARD)}</b><p>Tell friends about Kapra Silai. They get PKR 200 off; you get ${ks5Pkr(KS5_REF_REWARD)} in your wallet when they book. Code <b>${escapeHtml(g.refCode)}</b></p><button class="ks5-btn ks5-btn-wa ks5-btn-sm ks5-btn-block" onclick="ks5ShareReferral()">${ks5Icon('chat', 'ks5-ico-sm')} Share on WhatsApp</button></div>`;
+        return ks5OrigRenderScreen(n).replace('<button onclick="goToScreen(11)"', share + '<button style="margin-top:12px" onclick="goToScreen(11)"');
+      }
+      if (n === 18) {
+        const g = ks5Schema();
+        const card = `
+          <div class="ks5-wallet" style="font-family:Inter,system-ui,sans-serif">
+            <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:12.5px;color:#cdebdf;font-weight:700">Kapra wallet</span><span class="ks5-pill ks5-pill-glass">Code ${escapeHtml(g.refCode)}</span></div>
+            <div class="bal">${ks5Pkr(g.wallet)}</div>
+            <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+              <button class="ks5-btn ks5-btn-gold ks5-btn-sm" onclick="goToScreen(21)">${ks5Icon('gift', 'ks5-ico-sm')} Refer &amp; earn</button>
+              <button class="ks5-btn ks5-btn-ghost ks5-btn-sm" onclick="goToScreen(20)">${ks5Icon('tag', 'ks5-ico-sm')} Offers</button>
+              <button class="ks5-btn ks5-btn-ghost ks5-btn-sm" onclick="goToScreen(22)">${ks5Icon('store', 'ks5-ico-sm')} Partner hub</button>
+            </div>
+          </div>`;
+        const anchor = '<div class="divide-y divide-slate-100 border border-slate-200 rounded-2xl overflow-hidden bg-white text-xs font-bold text-slate-700">';
+        return ks5OrigRenderScreen(n).replace(anchor, card + anchor);
+      }
+      return ks5OrigRenderScreen(n);
+    };
+
+    // One UI everywhere: the website uses the same responsive screens as the app.
+    const ks5OrigSwitchView = switchAppViewMode;
+    switchAppViewMode = function (mode) {
+      ks5OrigSwitchView('mobile');
+      ks5SyncNav();
+    };
+    setWebsiteLayoutMode = function () { closeAppModal(); renderApp(); };
+
+    const ks5OrigGoTo = goToScreen;
+    goToScreen = function (n) {
+      ks5OrigGoTo(n);
+      ks5SyncNav();
+    };
+
+    const ks5OrigRenderApp = renderApp;
+    renderApp = function () {
+      ks5Schema();
+      ks5OrigRenderApp();
+      ks5SyncNav();
+    };
+
+    const ks5OrigBook = bookOrderFrom18Flow;
+    bookOrderFrom18Flow = function () {
+      const g = ks5Schema();
+      const tailor = db.tailors.find(t => t.id === appState.studio.tailorId) || db.tailors[0];
+      const baseAmt = appState.selectedSpeedPrice || tailor.basePrice;
+      const res = ks5PrepareCheckout(baseAmt);
+      const firstOrder = ks5MyOrders().length === 0;
+      const before = db.orders.length;
+      ks5OrigBook();
+      if (db.orders.length <= before) return;
+      const o = db.orders[0];
+      const now = new Date();
+      o.createdAt = now.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }) + ' | ' + now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+      o.offerCode = res.chosen ? res.chosen.offer.code : '';
+      o.offerDiscount = res.offerDisc;
+      o.walletUsed = res.walletUse;
+      const design = KS5_DESIGNS.find(d => d.id === appState.ks5.designId);
+      if (design) { o.designId = design.id; o.designName = design.name; }
+      o.platformCommission = Math.round(o.totalPrice * KS5_COMMISSION);
+      o.tailorPayout = o.totalPrice - o.platformCommission;
+      if (o.offerCode) g.offerUses[o.offerCode] = (g.offerUses[o.offerCode] || 0) + 1;
+      if (res.walletUse) {
+        g.wallet -= res.walletUse;
+        g.ledger.unshift({ amt: -res.walletUse, note: `Used on order #${o.id}`, date: o.createdAt });
+      }
+      if (firstOrder && g.referredBy) {
+        syncBackendEvent('POST', '/api/v1/referrals/convert', { refCode: g.referredBy, orderId: o.id, reward: KS5_REF_REWARD });
+      }
+      appState.ks5.code = null; appState.ks5.auto = true; appState.ks5.useWallet = false; appState.ks5.designId = null;
+      appState.studio.promoDiscount = 0; appState.studio.promoCode = '';
+      saveDatabase();
+      renderApp();
+    };
+
+    const ks5OrigFeedback = submitOrderFeedback;
+    submitOrderFeedback = function () {
+      const g = ks5Schema();
+      const o = db.orders.find(x => x.id === appState.activeOrderId) || db.orders[0];
+      const firstReview = o && !o.reviewed;
+      ks5OrigFeedback();
+      if (firstReview && o.reviewed) {
+        g.wallet += KS5_REVIEW_REWARD;
+        g.ledger.unshift({ amt: KS5_REVIEW_REWARD, note: `Review reward, order #${o.id}`, date: new Date().toLocaleDateString('en-GB') });
+        saveDatabase();
+        showToast('Wallet credited', `${ks5Pkr(KS5_REVIEW_REWARD)} added for your review. Use it on your next order.`, 'success');
+      }
+    };
+
+    // Old promo box in the 3D studio now uses the same offers engine
+    applyPromoCode = function () {
+      const input = document.getElementById('promoCodeInput');
+      const code = (input ? input.value : '').trim().toUpperCase();
+      const o = KS5_OFFERS.find(x => x.code === code);
+      const base = (typeof calculateStudioTotals === 'function' && calculateStudioTotals().subtotal) || 2000;
+      const r = ks5CheckOffer(o, base);
+      appState.studio.promoCode = code;
+      appState.studio.promoDiscount = r.ok ? r.disc : 0;
+      showToast(r.ok ? 'Promo applied' : 'Promo not applied', r.ok ? `${code} saves you ${ks5Pkr(r.disc)}.` : r.why, r.ok ? 'success' : 'warning');
+      renderApp();
+    };
+
+    const ks5OrigDrawer = openNavigationDrawerModal;
+    openNavigationDrawerModal = function () {
+      ks5OrigDrawer();
+      const content = document.getElementById('appModalContent');
+      if (!content) return;
+      const links = [[19, 'shirt', 'Latest designs'], [20, 'tag', 'Offers'], [21, 'gift', 'Refer & earn'], [22, 'store', 'Partner hub']];
+      content.insertAdjacentHTML('afterbegin', `<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;font-family:Inter,system-ui,sans-serif">${links.map(([n, ic, l]) =>
+        `<button onclick="closeAppModal(); goToScreen(${n});" style="display:flex;align-items:center;gap:8px;padding:12px;border-radius:14px;background:#f0faf5;border:1px solid #dcf3ea;font-weight:800;font-size:13px;color:#053b2c">${ks5Icon(ic, 'ks5-ico-sm')}${l}</button>`).join('')}</div>`);
+    };
+
+    // ---------------------------------------------------------------------------
+    // Navigation: desktop top bar + new bottom tab bar (same destinations)
+    // ---------------------------------------------------------------------------
+    const KS5_TABS = [
+      { key: 'home', screen: 3, icon: 'home', label: 'Home' },
+      { key: 'designs', screen: 19, icon: 'shirt', label: 'Designs' },
+      { key: 'offers', screen: 20, icon: 'tag', label: 'Offers' },
+      { key: 'orders', screen: 15, icon: 'package', label: 'Orders' },
+      { key: 'account', screen: 18, icon: 'user', label: 'Account' }
+    ];
+    function ks5ActiveKey() {
+      if (appState.currentRole !== 'customer' || appState.customerTab !== 'flow18') return '';
+      const n = appState.uiScreen;
+      if (n === 19) return 'designs';
+      if (n === 20) return 'offers';
+      if ([10, 11, 12, 13, 14, 15, 16].includes(n)) return 'orders';
+      if ([17, 18, 21].includes(n)) return 'account';
+      if (n === 22) return 'partner';
+      return 'home';
+    }
+    function ks5BuildNav() {
+      const wrapper = document.getElementById('deviceWrapper');
+      if (wrapper && !document.getElementById('ks5TopNav')) {
+        const top = document.createElement('div');
+        top.id = 'ks5TopNav';
+        wrapper.insertBefore(top, wrapper.firstChild);
+      }
+      const bottom = document.getElementById('customerBottomNav');
+      if (bottom && !bottom.classList.contains('ks5-bnav')) bottom.classList.add('ks5-bnav');
+    }
+    function ks5SyncNav() {
+      ks5BuildNav();
+      const key = ks5ActiveKey();
+      const top = document.getElementById('ks5TopNav');
+      if (top) {
+        const items = [['home', 3, 'Home'], ['designs', 19, 'Latest designs'], ['offers', 20, 'Offers'], ['tailors', 5, 'Tailors'], ['orders', 15, 'My orders'], ['refer', 21, 'Refer & earn'], ['partner', 22, 'For darzis']];
+        const unread = (db.notifications || []).filter(x => x.unread).length;
+        top.innerHTML = `<div class="ks5-nav-in">
+          <button onclick="goToScreen(3)" style="background:none;border:0;cursor:pointer;padding:0" class="ks5-logo"><span class="ks5-logo-mark">${ks5Icon('scissors')}</span><span>KapraSilai<small>kaprasilai.pk</small></span></button>
+          <nav>${items.map(([k, n, l]) => `<button class="${key === k || (k === 'refer' && appState.uiScreen === 21) ? 'on' : ''}" onclick="goToScreen(${n})">${l}</button>`).join('')}</nav>
+          <span class="ks5-spacer"></span>
+          <button class="ks5-iconbtn" style="cursor:pointer" onclick="goToScreen(17)" aria-label="Notifications">${ks5Icon('bell')}${unread ? `<span class="ks5-dot">${unread}</span>` : ''}</button>
+          <button class="ks5-iconbtn" style="cursor:pointer" onclick="goToScreen(18)" aria-label="Account">${ks5Icon('user')}</button>
+          <button class="ks5-btn ks5-btn-pri ks5-btn-sm" style="border:0;cursor:pointer" onclick="goToScreen(4)">${ks5Icon('scissors', 'ks5-ico-sm')} Book now</button>
+        </div>`;
+      }
+      const bottom = document.getElementById('customerBottomNav');
+      if (bottom) {
+        const myOrders = db.orders.filter(o => o.statusIndex < 6).length;
+        bottom.innerHTML = KS5_TABS.map(t => `
+          <button class="${key === t.key ? 'on' : ''}" onclick="goToScreen(${t.screen})">
+            ${ks5Icon(t.icon)}<span>${t.label}</span>${t.key === 'orders' && myOrders ? `<span class="ks5-dot">${myOrders}</span>` : ''}
+          </button>`).join('');
+      }
+    }
+
+    // ---------------------------------------------------------------------------
+    // Boot: deep links (?ref=, ?design=, ?tailor=, ?screen=) for sharing and growth
+    // ---------------------------------------------------------------------------
+    function ks5HandleDeepLinks() {
+      const g = ks5Schema();
+      const p = new URLSearchParams(window.location.search);
+      const ref = (p.get('ref') || '').trim().toUpperCase();
+      if (ref && ref !== g.refCode && !g.referredBy && ks5MyOrders().length === 0) {
+        g.referredBy = ref;
+        appState.ks5.code = 'FRIEND200';
+        appState.ks5.auto = false;
+        saveDatabase();
+        syncBackendEvent('POST', '/api/v1/referrals/visit', { refCode: ref });
+        setTimeout(() => showToast('Welcome to Kapra Silai', 'Your friend’s gift FRIEND200 (PKR 200 off) is ready for your first order.', 'success'), 600);
+      }
+      const design = p.get('design');
+      const tailor = p.get('tailor');
+      const screen = parseInt(p.get('screen') || '', 10);
+      if (design && KS5_DESIGNS.some(d => d.id === design)) { goToScreen(19); ks5OpenDesign(design); }
+      else if (tailor && db.tailors.some(t => t.id === tailor)) { appState.studio.tailorId = tailor; goToScreen(6); }
+      else if (screen >= 1 && screen <= 22) { goToScreen(screen); }
+    }
+
+    ks5BuildNav();
+    window.addEventListener('DOMContentLoaded', () => {
+      ks5Schema();
+      ks5SyncNav();
+      ks5HandleDeepLinks();
+      if (appState.currentRole === 'customer' && appState.customerTab === 'flow18' && appState.uiScreen === 3) renderApp();
+    });
+  </script>
+
 </body></html>
