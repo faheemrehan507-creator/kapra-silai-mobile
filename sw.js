@@ -11,6 +11,8 @@ self.addEventListener('activate', (e) => {
 });
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
+  // Never cache live backend data (orders, accounts) on the device
+  if (e.request.url.indexOf('.supabase.co') !== -1) return;
   e.respondWith(
     fetch(e.request)
       .then((res) => {

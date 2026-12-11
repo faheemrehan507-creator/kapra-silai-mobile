@@ -612,6 +612,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" crossorigin="anonymous"></script>
+  <!-- Kapra Cloud (Supabase backend). In the APK the page has no real web origin, so load it from the repo via jsDelivr. -->
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      s.src = location.hostname.indexOf('appassets') !== -1 || location.protocol === 'file:'
+        ? 'https://cdn.jsdelivr.net/gh/faheemrehan507-creator/kapra-silai-mobile@main/kapra-cloud.js'
+        : 'kapra-cloud.js';
+      document.head.appendChild(s);
+    })();
+  </script>
   <script>
     window.tailwind = window.tailwind || {};
     tailwind.config = {
@@ -1956,6 +1966,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     async function syncBackendEvent(method, endpoint, payload) {
+      if (window.KapraCloud && KapraCloud.enabled()) { saveDatabase(); return KapraCloud.sync(method, endpoint, payload); }
       const startMs = Date.now();
       saveDatabase();
       const candidates = resolveActiveBackendBaseUrls();
@@ -1991,6 +2002,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     async function bootstrapFromLiveBackend(forceToast = false) {
+      if (window.KapraCloud && KapraCloud.enabled()) return KapraCloud.bootstrap(forceToast);
       const candidates = resolveActiveBackendBaseUrls();
       for (const base of candidates) {
         try {
@@ -2345,6 +2357,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     function handleAuthSubmit() {
+      if (window.KapraCloud && KapraCloud.enabled()) return KapraCloud.handleAuth();
       ensureExtendedBackendSchema();
       if (appState.authMode === 'signup') {
         const name = (document.getElementById('authNameInput')?.value || '').trim();
@@ -2581,6 +2594,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         localStorage.setItem('KAPRA_CLOUD_KEY', appState.cloudApiKey);
       } catch (e) {}
       closeAppModal();
+      if (/supabase\.co/.test(appState.cloudBackendUrl) && appState.cloudApiKey) { location.reload(); return; }
       showToast('Cloud Backend Configured!', appState.cloudBackendUrl ? `Connected to ${appState.cloudBackendUrl}` : 'Running in Local Persistent DB Mode.', 'success');
     }
 
@@ -5865,6 +5879,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       appState.activeOrderId = newOrderId;
       logApiCall('POST', '/api/v1/orders', 201, `Created order ${newOrderId} (${s.garmentType}) Total PKR ${calc.total}`);
       saveDatabase();
+      if (window.KapraCloud && KapraCloud.enabled()) syncBackendEvent('POST', '/api/v1/orders', newOrder);
       showToast('Order Confirmed!', `Order ${newOrderId} booked! Rider Bilal dispatched for fabric pickup.`, 'success');
       navigateCustomerTab('orders');
     }
@@ -6183,6 +6198,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     function advanceOrderStatus(orderId) {
+      if (window.KapraCloud && KapraCloud.enabled()) return KapraCloud.advanceOrder(orderId);
       const order = db.orders.find(o => o.id === orderId);
       if (!order || order.statusIndex >= 6) return;
       order.statusIndex += 1;
