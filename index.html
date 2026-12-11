@@ -2195,10 +2195,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <span class="hidden md:inline">${appState.isLoggedIn ? escapeHtml(db.currentUser.name.split(' ')[0]) : 'Login / Sign Up'}</span>
               </button>
 
-              <a href="https://github.com/faheemrehan507-creator/kapra-silai-mobile/releases/latest" target="_blank" rel="noopener noreferrer" class="hidden sm:flex px-3 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs shadow-xs items-center gap-1.5 transition">
+              ${isNativeApkEnv() ? '' : `<a href="https://github.com/faheemrehan507-creator/kapra-silai-mobile/releases/latest" target="_blank" rel="noopener noreferrer" class="hidden sm:flex px-3 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs shadow-xs items-center gap-1.5 transition">
                 <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
                 <span>Download Android App</span>
-              </a>
+              </a>`}
               <button onclick="goToScreen(4)" class="px-3.5 py-2 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-extrabold text-xs shadow-xs flex items-center gap-1.5 transition">
                 <i data-lucide="scissors" class="w-3.5 h-3.5"></i>
                 <span>Book Stitching</span>
@@ -2661,7 +2661,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         window.__FORCE_NATIVE_APK__ ||
         window.location.hostname.includes('appassets.kaprasilai.pk') ||
         window.location.search.includes('apk=1') ||
-        (navigator.userAgent && navigator.userAgent.includes('; wv)'))
+        (navigator.userAgent && (navigator.userAgent.includes('; wv)') || navigator.userAgent.includes('KapraSilaiApp')))
       );
     }
 

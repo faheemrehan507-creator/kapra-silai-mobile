@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.stitchtech.kaprasilai.v4",
+      "sha256_cert_fingerprints": [
+        "5C:8B:74:26:56:32:DB:12:9C:FB:42:3A:D3:C6:7E:CA:5C:B7:89:2E:A3:EE:B9:9A:15:AF:EB:CD:0C:91:D5:AD"
+      ]
+    }
+  }
+]
